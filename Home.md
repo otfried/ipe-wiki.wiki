@@ -1,6 +1,5 @@
-This Wiki is meant for Ipe users to contribute tips and tricks, and generally any kind of documentation on using Ipe.
-
-[TOC]
+This Wiki is meant for Ipe users to contribute tips and tricks, and
+generally any kind of documentation on using Ipe.
 
 #Downloading Ipe#
 
@@ -8,36 +7,27 @@ Binary Ipe packages are available for a number of platforms:
 
 ##Windows##
 
-A Windows package for Ipe is on [Sourceforge](http://sourceforge.net/projects/ipe7/files/).
+A Windows package for Ipe is on [GitHub](http://otfried.github.io/ipe/releases).
 
 ##Mac OSX##
 
-A Mac OSX package for Ipe is on [Sourceforge](http://sourceforge.net/projects/ipe7/files/).
+A Mac OSX package for Ipe is on [GitHub](http://otfried.github.io/ipe/releases).
 
 ##Debian and Ubuntu##
 
-Ipe is included in Debian and Ubuntu
-and can be installed by saying *apt-get install ipe*.
-(You may need to say *apt-get update* first to make sure you
-get the latest version.)  
+Ipe is included in Debian and Ubuntu and can be installed by saying
+*apt-get install ipe*.  (You may need to say *apt-get update* first to
+make sure you get the latest version.)
   
-The  [Debian package for Ipe](http://packages.debian.org/src:ipe) is 
-maintained by Steve Robbins.  The Ubuntu package is created from the Debian package by a Ubuntu packaging team.
-
-##Fedora Core##
-
-Ipe 6 is in Fedora Extras.  This means that 
-
-    yum install ipe ipe-doc ipe-devel
-
-should install Ipe 6 on your system.
-  
-The Fedora Core package for Ipe is maintained by Laurent Rineau.
+The [Debian package for Ipe](http://packages.debian.org/src:ipe) is
+maintained by Steve Robbins.  The Ubuntu package is created from the
+Debian package by a Ubuntu packaging team.
 
 ##openSuse##
 
-RPM packages for openSuse are available through the [openSUSE build service](http://software.opensuse.org/search)
-or directly in this [repository](http://download.opensuse.org/repositories/home:/radomir_cernoch).
+RPM packages for openSuse are available through the [openSUSE build
+service](http://software.opensuse.org/search) or directly in this
+[repository](http://download.opensuse.org/repositories/home:/radomir_cernoch).
   
 This package is maintained by Radomir Cernoch.
 
@@ -52,9 +42,7 @@ On Ubuntu, do the following:
     # Download and untar the source package.
     # Edit ./src/config.mak, uncomment the line #IPEPREFIX  := /usr/local
     # Install the following:
-      sudo apt-get install liblua5.2-dev libqt4-dev libcairo2-dev libturbojpeg libjpeg-turbo8-dev checkinstall
-    # Due to a bug in the libturbojpeg package, execute a one-line fix:
-      sudo ln -s /usr/lib/x86_64-linux-gnu/libturbojpeg.so.0.0.0 /usr/lib/x86_64-linux-gnu/libturbojpeg.so
+      sudo apt-get install liblua5.2-dev libqt4-dev libcairo2-dev checkinstall
     # cd to ./src
     # Run 'make'.
     # Run 'sudo checkinstall make install'.
@@ -68,10 +56,8 @@ following commands. Commands started with # should be typed as root.
 
     # yum -y install cairo-devel qt-devel lua-devel gcc gcc-c++
     $ cd ipe/src
-    (The following line uncomments the /usr/local IPEPREFIX in config.mak)
-    $ sed -i "s/#IPEPREFIX\s*:=\s*\/usr\/local$/IPEPREFIX := \/usr\/local/" config.mak
-    $ make
-    # make install
+    $ make IPEPREFIX=/usr/local
+    # make install IPEPREFIX=/usr/local
     # echo /usr/local/lib/ >/etc/ld.so.conf.d/ipe7.conf
     # ldconfig
     $ ipe
@@ -80,10 +66,13 @@ On Archlinux, do the following (if you have yaourt installed):
 
     yaourt -S ipe --noconfirm
 
-Done. In the future, when ipe is in community repository, then it would be possible to always do
+In the future, when ipe is in community repository, then it would be
+possible to always do
+
     pacman -S ipe
 
-Done. (This is not possible yet. So please vote for it to happen at http://aur.archlinux.org/packages.php?ID=7971
+(This is not possible yet. So please vote for it to happen at
+http://aur.archlinux.org/packages.php?ID=7971)
 
 ##Mac OSX##
 
@@ -235,7 +224,6 @@ The Ipe distribution already includes a few Ipelets (such as *Insert image* and 
 * [Plot functions, create parametric plots](http://www6.svsu.edu/~jhlavace/ipeplots/ipeplots.tar.bz2), the [manual](http://www6.svsu.edu/~jhlavace/ipeplots/manual.pdf) is separately available at.  An [older fork](https://github.com/zhengdao/ipelets/raw/master/plot.lua) (that uses # of samples and cubic splines) has now been incorporated into the main release.
 * [Insert PDF/EPS/IPE pictures](https://github.com/zhengdao/ipelets/raw/master/epspdfipe.lua)
 * [Making presentation boxes](<https://github.com/zhengdao/ipelets/raw/master/presentation.lua).  There is an [example](Home/attachment/Boxes-2.pdf).  The [Graph Ipelet](Graph_Ipelet) (see below) comes with a new version of the presentation ipelet.
-* [Reload all ipelets and check for duplicate shortcuts](https://github.com/zhengdao/ipelets/raw/master/debug.lua) (good for debugging ipelet): 
 * The [Graph Ipelet](Graph_Ipelet) helps when drawing graphs: you can move vertices (and edges will follow) or shorten edges (such that arrow heads touch vertex disks).
 * The [GML Exporter](https://github.com/marcelrad/ipelet_gml_exporter) exports a graph to gml format. This Ipelet handles graphs similar to the [Graph Ipelet](Graph_Ipelet).
 * The [Pagenumbers Ipelet](Pagenumbers_Ipelet) provides some page numbering features that are not covered by the built in page numbering mechanism of Ipe.
