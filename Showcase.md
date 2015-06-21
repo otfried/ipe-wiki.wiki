@@ -1,0 +1,92 @@
+#Showcase#
+
+##New features in Ipe 7##
+
+* You can convert SVG images to Ipe format using **svgtoipe**.  (Example: [original SVG](http://tavmjong.free.fr/INKSCAPE/DRAWINGS/), [Ipe version](Home/attachment/Dragonfly.pdf), [PNG version](Home/attachment/Dragonfly.png).)
+
+* Gradients: [spiral (Ipe)](Spiral.pdf), ![spiral (png)](/otfried/ipe-wiki/blob/master/images/Spiral.png), [ball (Ipe)](Ball.pdf), [[img src=Ball.png alt="ball (png)"]]
+* Clipping: [clip1 (Ipe)](Home/attachment/Clip1.pdf), [[img src=Clip1.png alt="clip1 (png)"]], [clip2 (Ipe)](Home/attachment/Clip2.pdf), [[img src=Clip2.png alt="clip2 (png)"]]
+* Transparency: [intaglio (Ipe)](Home/attachment/Intaglio.pdf), [[img src=Intaglio.png alt="intaglio (png)"]], [transparency (Ipe)](Home/attachment/Transparency2.pdf), [[img src=Transparency2.png alt="transparency (png)"]]
+* Tiling patterns: [tiling (Ipe)](Home/attachment/Tiling1.pdf), [[img src=Tiling1.png alt="tiling (png)"]]
+* User-defined arrows: [arrows (Ipe)](Home/attachment/Arrows1.pdf), [[img src=Arrows1.png alt="arrows (png)"]]
+
+##Figures##
+
+* A library of figures: <http://melusine.eu.org/lab/ipe> (by Gwenaël Cléon)
+<table>
+	<tr>
+		<th width="24%"><img src="Home/attachment/concentric_conductors.png" width=160px /></th>
+		<th width="24%"><img src="Home/attachment/fullsky_2stars.png" width=160px /></th>
+		<th width="24%"><img src="Home/attachment/phys102_spr2014_hihw4-3.png" width=160px /></th>
+		<th width="24%"><img src="Home/attachment/prism_min_deviation.png" width=160px /></th>
+	</tr>
+</table>
+* (Add your stuff here)
+
+##Presentations##
+
+<table>
+	<tr>
+		<th width="24%"><img src="Home/attachment/Tsp.png" width=160px /></th>
+		<th width="24%"><img src="Home/attachment/Closestpair-by-divideandconquer.png" width=160px /></th>
+		<th width="24%"><img src="Home/attachment/Peeling_meshed_potatoes.png" width=160px /></th>
+		<th width="24%"><img src="Home/attachment/Feedlinks_in_road_networks.png" width=160px /></th>
+	</tr>
+	<tr>	
+		<td><a href="Home/attachment/Tsp.pdf">"The Traveling Salesman Problem under squared Euclidean distances"</a><br />
+			(talk given at <a href="http://stacs.loria.fr/">STACS 2010</a> by Alexander Wolff)</td>
+		<td><a href="Home/attachment/Closestpair-by-divideandconquer.pdf">"Closest pair by divide and conquer"</a><br />
+			(lecture by Alexander Wolff; in German)</td>
+		<td><a href="Home/attachment/Peeling_meshed_potatoes.pdf">"Peeling meshed potatoes"</a><br />
+			(talk by Maarten Löffler)</td>
+		<td><a href="Home/attachment/Feedlinks_in_road_networks.pdf">Feedlinks for road networks"</a><br />
+			(talk by Maarten Löffler; watch this with Acrobat reader in full-screen mode!)</td>
+	</tr>
+	<tr>
+		<td><img src="Home/attachment/Mlcm-talk.png" width=160px /></td>
+		<td><img src="Home/attachment/Fuzzy_flow.png" width=160px /></td>
+		<td><img src="Home/attachment/Colour-patterns.png" width=160px /></td>
+	</tr>
+	<tr>	
+		<td><a href="Home/attachment/Mlcm-talk.pdf">"An improved algorithm for the metro-line crossing minimization problem"</a><br />
+			(talk given at <a href="http://facweb.cs.depaul.edu/gd2009/gd2009.asp">GD 2009</a> by Martin Nöllenburg)</td>
+		<td><a href="Home/attachment/Fuzzy_flow.pdf">"Flow Computations on Imprecise Terrains"</a><br />
+			(talk given at <a href="http://eurocg11.inf.ethz.ch/">EuroCG 2011</a> by Anne Driemel)</td>
+		<td><a href="Home/attachment/Colour-patterns.pdf">"Colour patterns [...] of rectangular subdivisions"</a><br />
+			(talk given at <a href="http://eurocg08.loria.fr/">EuroCG 2008</a> by Herman Haverkort)</td>
+	</tr>
+</table>
+(Add your stuff here)
+
+##Posters##
+
+<table>
+	<tr>
+		<th width="48%" ><img src="Home/attachment/RAC-PSE-preview.png" width=160px /></th>
+		<th width="48%" ><img src="Home/attachment/RacSim-preview.png" width=160px /></th>
+	</tr>
+	<tr>	
+		<td><a href="Home/attachment/RAC-PSE.pdf">"Drawing Graphs with Vertices at Specified Points and Crossings at Large Angles"</a><br />
+			(Poster presented at <a href="http://www.win.tue.nl/GD2011/">GD 2011</a> by Martin Fink)</td>
+		<td><a href="Home/attachment/RacSim.pdf">"Simultaneous Drawing of Planar Graphs with Right-Angle Crossings and Few Bends"</a><br />
+			(Poster presented at <a href="http://gd2014.informatik.uni-wuerzburg.de/">GD 2014</a> by Philipp Kindermann)</td>
+	</tr>
+
+	<tr>
+		<th width="48%" ><img src="PIGRA_Poster/attachment/pigra-poster.svg" width=160px /></th>
+		<th width="48%"></th>
+	</tr>
+	<tr>	
+		<td><a href="PIGRA_Poster">"PIGRA - A Tool for Pixelated Graph Representations"</a><br />
+			(Poster presented at <a href="http://gd2014.informatik.uni-wuerzburg.de/">GD 2014</a> by Benjamin Niedermann)</td>
+		<td></td>
+	</tr>
+</table>
+
+(Add your stuff here)
+
+##T-shirts##
+
+[[img src=Fuzzy_flow_Tshirt_preview.png width=160px]]<br />["Flow Computations on Imprecise Terrains"](Home/attachment/Fuzzy_flow_Tshirt.pdf) <br />(T-shirt worn at [EuroCG 2011](http://eurocg11.inf.ethz.ch) by Anne Driemel, Herman Haverkort and Rodrigo Silveira)
+
+(Add your stuff here)
