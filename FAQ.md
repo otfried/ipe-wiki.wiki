@@ -6,16 +6,16 @@ Where can I get support for Ipe?
 
 You are already looking at the __FAQ__ - good!
 
-Have you looked at the __manual__? 
+Have you looked at the [manual](http://ipe.otfried.org/manual/manual.html)? 
 
 Your next stop for support is this __Wiki__ - you are in the right place!
 
 If you need help compiling or using Ipe, please post on the __Ipe discussion list__.
 
-If you have found a bug in Ipe, please go to [Ipe bugzilla](http://bugzilla.html).
+If you have found a bug in Ipe, please go to [Ipe bugzilla](http://ipe.otfried.org/bugzilla.html).
 Verify that the bug has not been reported before, and file a bug report. (If the bug has been reported before but is not fixed yet, you can add additional information to the existing bug report that would help solve the problem.)
 
-If you want to say how much you love Ipe, you can leave a review on [SourceForge](http://sourceforge.net/projects/ipe7), or send email to the author. 
+If you want to say how much you love Ipe, you can like Ipe or comment on its [Facebook page](https://www.facebook.com/drawing.editor.Ipe7) or even send email to the author. 
 But please note that he hardly ever replies directly to Email about Ipe (he has a day job and many demanding students to advise).
 
 I want more/other choices for colors!
