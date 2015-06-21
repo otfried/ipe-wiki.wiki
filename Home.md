@@ -91,7 +91,7 @@ See the instructions in the *install.txt* file in the source distribution
 
 * You can convert SVG images to Ipe format using **svgtoipe**.  (Example: [original SVG](http://tavmjong.free.fr/INKSCAPE/DRAWINGS/), [Ipe version](Home/attachment/Dragonfly.pdf), [PNG version](Home/attachment/Dragonfly.png).)
 
-* Gradients: [spiral (Ipe)](Home/attachment/Spiral.pdf), [[img src=https://github.com/otfried/ipe-wiki/blob/master/images/Spiral.png alt="spiral (png)"]], [ball (Ipe)](Home/attachment/Ball.pdf), [[img src=Ball.png alt="ball (png)"]]
+* Gradients: [spiral (Ipe)](Spiral.pdf), ![spiral (png)](/otfried/ipe-wiki/blob/master/images/Spiral.png), [ball (Ipe)](Ball.pdf), [[img src=Ball.png alt="ball (png)"]]
 * Clipping: [clip1 (Ipe)](Home/attachment/Clip1.pdf), [[img src=Clip1.png alt="clip1 (png)"]], [clip2 (Ipe)](Home/attachment/Clip2.pdf), [[img src=Clip2.png alt="clip2 (png)"]]
 * Transparency: [intaglio (Ipe)](Home/attachment/Intaglio.pdf), [[img src=Intaglio.png alt="intaglio (png)"]], [transparency (Ipe)](Home/attachment/Transparency2.pdf), [[img src=Transparency2.png alt="transparency (png)"]]
 * Tiling patterns: [tiling (Ipe)](Home/attachment/Tiling1.pdf), [[img src=Tiling1.png alt="tiling (png)"]]
