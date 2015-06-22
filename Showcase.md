@@ -77,7 +77,7 @@
 		<th width="48%"></th>
 	</tr>
 	<tr>	
-		<td><a href="PIGRA_Poster">"PIGRA - A Tool for Pixelated Graph Representations"</a><br />
+		<td><a href="PIGRA Poster">"PIGRA - A Tool for Pixelated Graph Representations"</a><br />
 			(Poster presented at <a href="http://gd2014.informatik.uni-wuerzburg.de/">GD 2014</a> by Benjamin Niedermann)</td>
 		<td></td>
 	</tr>

@@ -16,12 +16,14 @@
 
 * [Tracing over images](Tracing)
 
+##Customizing Ipe##
+
 * [Adding more colours, etc](Editing stylesheets)
 
 * [Change keyboard shortcuts](Shortcuts)
 
 * [Change mouse behaviour](Mouse)
 
-##Creating multi-page figures (e.g. presentations)##
+##Creating presentations)##
 
 * [Presentations](Presentations)

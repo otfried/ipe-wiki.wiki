@@ -1,5 +1,3 @@
-#Editing stylesheets#
-
 There are two ways to specify colours, line widths, fill styles, and
 so on in Ipe. You can either use one of the symbol values provided,
 such as `ultrafat`, or `darkgreen`; or you can specify exact values
