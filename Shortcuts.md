@@ -1,6 +1,9 @@
 #Shortcuts#
 
-Keyboard shortcuts can be changed by putting the configuration in an file of extension .lua under .ipe/ipelets (or whatever directory the "show configuration" menu (under Help) gives you. The following is one example:
+Keyboard shortcuts can be changed by putting the configuration in an
+file of extension .lua under .ipe/ipelets (or whatever directory the
+"show configuration" menu (under Help) gives you). The following is
+one example:
 
 ~~~~~
  ----------------------------------------------------------------------
@@ -100,7 +103,6 @@ Keyboard shortcuts can be changed by putting the configuration in an file of ext
  shortcuts.paste_page = "Ctrl+Shift+V"
  shortcuts.delete_page = nil
  shortcuts.edit_title = "Ctrl+P"
- shortcuts.ipelet_1_epspdfipe= "I"
 
  shortcuts.ipelet_1_presentation = "Shift+B"
  shortcuts.ipelet_2_presentation = "F9"
