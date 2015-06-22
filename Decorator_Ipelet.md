@@ -1,12 +1,11 @@
-# Decorator Ipelet #
-
 With the decorator ipelet, you can decorate other objects (by for
 example surrounding them with a box).  The ipelet is flexible in the
 sense that you can define your own decorator objects.  The following
-example (click on the figure to download the ipe-file) illustrates the
-usage.
+example ([Ipe
+file](/otfried/ipe-wiki/blob/master/images/decorator.ipe)) illustrates
+the usage.
 
-![Decorator examples](/otfried/ipe-wiki/blob/master/images/decorator.svg) 
+![Decorator examples](/otfried/ipe-wiki/blob/master/images/decorator.png) 
 
 # Download & Installation #
 
