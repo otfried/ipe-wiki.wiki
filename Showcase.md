@@ -1,5 +1,3 @@
-#Showcase#
-
 ##New features in Ipe 7##
 
 * You can convert SVG images to Ipe format using **svgtoipe**.  (Example: [original SVG](http://tavmjong.free.fr/INKSCAPE/DRAWINGS/), [Ipe version](/otfried/ipe-wiki/blob/master/images/Dragonfly.pdf), [PNG version](/otfried/ipe-wiki/blob/master/images/Dragonfly.png).)
@@ -111,6 +109,10 @@
 
 ##T-shirts##
 
-[[img src=Fuzzy_flow_Tshirt_preview.png width=160px]]<br />["Flow Computations on Imprecise Terrains"](/otfried/ipe-wiki/blob/master/images/Fuzzy_flow_Tshirt.pdf) <br />(T-shirt worn at [EuroCG 2011](http://eurocg11.inf.ethz.ch) by Anne Driemel, Herman Haverkort and Rodrigo Silveira)
+![T_Shirt](/otfried/ipe-wiki/blob/master/images/Fuzzy_flow_Tshirt_preview.png)<br
+/> ["Flow Computations on Imprecise
+Terrains"](/otfried/ipe-wiki/blob/master/images/Fuzzy_flow_Tshirt.pdf)
+<br />(T-shirt worn at [EuroCG 2011](http://eurocg11.inf.ethz.ch) by
+Anne Driemel, Herman Haverkort and Rodrigo Silveira)
 
 (Add your stuff here)
