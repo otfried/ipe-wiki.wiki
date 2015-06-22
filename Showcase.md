@@ -2,10 +2,10 @@
 
 * You can convert SVG images to Ipe format using **svgtoipe**.  (Example: [original SVG](http://tavmjong.free.fr/INKSCAPE/DRAWINGS/), [Ipe version](/otfried/ipe-wiki/blob/master/images/Dragonfly.pdf), [PNG version](/otfried/ipe-wiki/blob/master/images/Dragonfly.png).)
 
-* Gradients: [spiral (Ipe)](Spiral.pdf), ![spiral
-  (png)](/otfried/ipe-wiki/blob/master/images/Spiral.png), [ball
-  (Ipe)](/otfried/ipe-wiki/blob/master/images/Ball.pdf), ![ball
-  (png)](/otfried/ipe-wiki/blob/master/images/Ball.png)
+* Gradients: [spiral (Ipe)](/otfried/ipe-wiki/blob/master/images/Spiral.pdf), 
+  ![spiral (png)](/otfried/ipe-wiki/blob/master/images/Spiral.png), 
+  [ball (Ipe)](/otfried/ipe-wiki/blob/master/images/Ball.pdf), 
+  ![ball (png)](/otfried/ipe-wiki/blob/master/images/Ball.png).
 
 * Clipping: [clip1 (Ipe)](/otfried/ipe-wiki/blob/master/images/Clip1.pdf), 
   ![clip1 (png)](/otfried/ipe-wiki/blob/master/images/Clip1.png),
@@ -73,8 +73,9 @@
  <td><img src="/otfried/ipe-wiki/blob/master/images/Feedlinks_in_road_networks.png" width=160px /></td>
 </tr>
 <tr>
- <td><a href="/otfried/ipe-wiki/blob/master/images/Feedlinks_in_road_networks.pdf">Feedlinks for road networks"</a><br />
-			(talk by Maarten Löffler; watch this with Acrobat reader in full-screen mode!)</td>
+ <td><a href="/otfried/ipe-wiki/blob/master/images/Feedlinks_in_road_networks.pdf">"Feedlinks for road networks"</a><br />
+ (talk by Maarten Löffler; watch this with Acrobat reader in full-screen 
+ mode)</td>
 </tr>
 
 </table>
