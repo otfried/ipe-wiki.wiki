@@ -1,5 +1,3 @@
-#QVoronoi ipelet#
-
 **qvoronoi** is an Ipelet to compute Voronoi diagrams, Order-2 and
 Order-3 Voronoi diagrams, Delaunay triangulations, and
 Furthest-point Voronoi diagrams.

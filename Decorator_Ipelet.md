@@ -6,11 +6,12 @@ sense that you can define your own decorator objects.  The following
 example (click on the figure to download the ipe-file) illustrates the
 usage.
 
-[![example](Decorator_Ipelet/attachment/decorator.svg)](Decorator_Ipelet/attachment/decorator.ipe)
+![Decorator examples](/otfried/ipe-wiki/blob/master/images/decorator.svg) 
 
 # Download & Installation #
 
-Download [decorator.lua](Decorator_Ipelet/attachment/decorator.lua)
+Download
+[decorator.lua](https://github.com/otfried/ipelets/blob/master/decorator/decorator.lua)
 and copy it to ~/.ipe/ipelets/ (or to some other directory for
 ipelets).
 
