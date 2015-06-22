@@ -4,11 +4,12 @@ The Ipe distribution already includes a few Ipelets (such as *Insert
 image* and *Align*) that are essential for using Ipe.  Here are other
 Ipelets that you may wish to install.
 
-* The [Decorator Ipelet](Decorator_Ipelet) lets you decorate your objects.
+* The [Decorator Ipelet](/otfried/ipelets/tree/master/decorator) lets
+  you decorate your objects.
 
-* The [Pagenumbers Ipelet](Pagenumbers_Ipelet) provides some page
-  numbering features that are not covered by the built in page
-  numbering mechanism of Ipe.
+* The [Pagenumbers Ipelet](/otfried/ipelets/tree/master/pagenumbers)
+  provides some page numbering features that are not covered by the
+  built in page numbering mechanism of Ipe.
 
 * **IpePlots** is an ipelet to plot functions and to create parametric
     plots.  The ipelet is
@@ -16,9 +17,9 @@ Ipelets that you may wish to install.
     the [manual](http://www6.svsu.edu/~jhlavace/ipeplots/manual.pdf)
     separately available.
  
-* The [Graph Ipelet](Graph_Ipelet) helps when drawing graphs: you can
-  move vertices (and edges will follow) or shorten edges (such that
-  arrow heads touch vertex disks).
+* The [Graph Ipelet](/otfried/ipelets/tree/master/graph) helps when
+  drawing graphs: you can move vertices (and edges will follow) or
+  shorten edges (such that arrow heads touch vertex disks).
 
 * [Ipelets providing access to many CGAL
   functions](http://www.cgal.org/Pkg/Ipelets)
@@ -27,7 +28,7 @@ Ipelets that you may wish to install.
     Order-3 Voronoi diagrams, Delaunay triangulations, and
     Furthest-point Voronoi diagrams. 
 
-* The [GML Exporter](https://github.com/marcelrad/ipelet_gml_exporter)
+* The [GML Exporter](/marcelrad/ipelet_gml_exporter)
   exports a graph to gml format. This Ipelet handles graphs similar to
   the [Graph Ipelet](Graph_Ipelet).
 
