@@ -4,16 +4,16 @@ Binary Ipe packages are available for a number of platforms:
 
 ##Windows##
 
-A Windows package for Ipe is on [GitHub](https://github.com/otfried/ipe/tree/master/releases)
+A Windows package for Ipe is on [GitHub](https://github.com/otfried/ipe/tree/master/releases).
 
 ##Mac OSX##
 
-A Mac OSX package for Ipe is on [GitHub](https://github.com/otfried/ipe/tree/master/releases)
+A Mac OSX package for Ipe is on [GitHub](https://github.com/otfried/ipe/tree/master/releases).
 
 ##Debian and Ubuntu##
 
 Ipe is included in Debian and Ubuntu and can be installed by saying
-*apt-get install ipe*.  (You may need to say *apt-get update* first to
+**apt-get install ipe**.  (You may need to say **apt-get update** first to
 make sure you get the latest version.)
   
 The [Debian package for Ipe](http://packages.debian.org/src:ipe) is
@@ -31,22 +31,30 @@ This package is maintained by Radomir Cernoch.
 
 ##Linux##
 
-On Ubuntu, do the following:
+###Ubuntu###
 
-    # Download and untar the source package.
-    # Edit ./src/config.mak, uncomment the line #IPEPREFIX  := /usr/local
-    # Install the following:
-      sudo apt-get install liblua5.2-dev libqt4-dev libcairo2-dev checkinstall
-    # cd to ./src
-    # Run 'make'.
-    # Run 'sudo checkinstall make install'.
-    # Check the 'name' from 'src' to 'ipe7'.
-    # Run 'sudo ldconfig'.
-    # Add a menu item pointing to /usr/local/bin/ipe
+Download and uncompress the file with the source code (I will assume
+it is in the folder ipe). Then, type the following commands.  (Change
+7.x.y to the current Ipe version, e.g. 7.1.8.)
 
-On Fedora, do the following. Download and uncompress the file with the
-source code (I will assume it is in the folder ipe). Then, type the
-following commands. Commands started with # should be typed as root.
+    $ sudo apt-get install checkinstall zlib1g-dev libqt4-dev
+    $ sudo apt-get install libfreetype6-dev libcairo2-dev libjpeg8-dev
+    $ sudo apt-get install liblua5.2-dev gsfonts
+    $ cd ./src
+    $ make IPEPREFIX=/usr/local IPE_USE_ICONV=-DIPE_USE_ICONV
+    $ sudo checkinstall --pkgname=ipe --pkgversion=7.x.y --backup=no \
+    	 --fstrans=no --default make install IPEPREFIX=/usr/local
+    $ sudo cp ../fontmaps/gsfonts-fontmap.xml \
+      	    /usr/local/share/ipe/7.x.y/fontmap.xml
+    $ sudo ldconfig
+
+Finally, you might add a menu item pointing to /usr/local/bin/ipe.
+
+###Fedora###
+
+Download and uncompress the file with the source code (I will assume
+it is in the folder ipe). Then, type the following commands. Commands
+started with # should be typed as root.
 
     # yum -y install cairo-devel qt-devel lua-devel gcc gcc-c++
     $ cd ipe/src
@@ -56,7 +64,9 @@ following commands. Commands started with # should be typed as root.
     # ldconfig
     $ ipe
 
-On Archlinux, do the following (if you have yaourt installed):
+###Archlinux###
+
+If you have yaourt installed:
 
     yaourt -S ipe --noconfirm
 
@@ -76,4 +86,5 @@ See the instructions in the *install.txt* file in the source distribution
 
     sudo port install ipe
 
-(you may need to clean up files from a previous non-macports installation first)
+(you may need to clean up files from a previous non-macports
+installation first)
