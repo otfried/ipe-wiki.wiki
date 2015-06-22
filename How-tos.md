@@ -1,9 +1,6 @@
-
-#How-tos#
-
 ##Integration with other programs##
 
-* [Matlab figure to IPE PDF](Matlab)
+* [Matlab figure to Ipe](Matlab)
 
 * [Writing Ipe files in Java](/otfried/ipe-wiki/tree/master/ipedraw)
 

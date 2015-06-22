@@ -1,12 +1,10 @@
-[TOC]
+#Creating Ipe documents from Matlab figures#
 
-#Creating IPE PDFs from Matlab Figures#
-
-In order to simply create nice IPE PDFs from Matlab figures we need to write a script that does the following:
+In order to simply create nice Ipe PDFs from Matlab figures we need to write a script that does the following:
 
 1. Save the figure as a PDF.
 * Crop the PDF (matlab gets this totally wrong). (Update: Actually I think this step isn't necessary)
-* Convert the generic PDF to an IPE-compatible PDF using pdf2ipe.
+* Convert the generic PDF to an Ipe-compatible PDF using pdf2ipe.
 
 ##Saving the figure as a PDF##
 
@@ -37,7 +35,7 @@ end
 
 print(figure_handle, '-dpdf', '-painters', '-r2400', filename); % Save as PDF
 CropPDF(filename); % Crop PDF
-PDFtoIPE(filename); % Convert to IPE-compatible PDF.
+PDFtoIpe(filename); % Convert to Ipe-compatible PDF.
 
 end
 ~~~~~~~~
@@ -64,13 +62,13 @@ movefile([pdffile '-crop.pdf'], [pdffile '.pdf']);
 end
 ~~~~~~~~
 
-##Converting the PDF to an IPE-compatible file##
+##Converting the PDF to an Ipe-compatible file##
 
 Finally add this file to your path. Be sure to change the code to point to the location of your pdf2ipe program.
 
 ~~~~~~~~
-function PDFtoIPE(pdffile)
-% Uses the PDFtoIPE program to convert the PDF to one IPE can edit.
+function PDFtoIpe(pdffile)
+% Uses the PDFtoIpe program to convert the PDF to one Ipe can edit.
 % pdffile is the file name (without the extension) to convert. It is
 % overwritten.
 
@@ -84,6 +82,3 @@ delete([pdffile '.xml']);
 
 end
 ~~~~~~~~
-
-#Alternative Way (Same quality, Easier, but perhaps bigger file)#
-Another method is to generate the EPS using Matlab, then use the ipelet [here](http://mail.cs.uu.nl/pipermail/ipe-discuss/2010-November/001173.html) to insert it. The plus side is that this is easier. The minus is that all fonts are converted to paths, hence a possibly bigger file (if you have many text).
