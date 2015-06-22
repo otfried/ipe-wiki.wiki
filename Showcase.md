@@ -45,61 +45,66 @@
 ##Presentations##
 
 <table>
-	<tr>
-		<th width="24%"><img src="/otfried/ipe-wiki/blob/master/images/Tsp.png" width=160px /></th>
-		<th width="24%"><img src="/otfried/ipe-wiki/blob/master/images/Closestpair-by-divideandconquer.png" width=160px /></th>
-		<th width="24%"><img src="/otfried/ipe-wiki/blob/master/images/Peeling_meshed_potatoes.png" width=160px /></th>
-		<th width="24%"><img src="/otfried/ipe-wiki/blob/master/images/Feedlinks_in_road_networks.png" width=160px /></th>
-	</tr>
-	<tr>	
-		<td><a href="/otfried/ipe-wiki/blob/master/images/Tsp.pdf">"The Traveling Salesman Problem under squared Euclidean distances"</a><br />
-			(talk given at <a href="http://stacs.loria.fr/">STACS 2010</a> by Alexander Wolff)</td>
-		<td><a href="/otfried/ipe-wiki/blob/master/images/Closestpair-by-divideandconquer.pdf">"Closest pair by divide and conquer"</a><br />
-			(lecture by Alexander Wolff; in German)</td>
-		<td><a href="/otfried/ipe-wiki/blob/master/images/Peeling_meshed_potatoes.pdf">"Peeling meshed potatoes"</a><br />
-			(talk by Maarten Löffler)</td>
-		<td><a href="/otfried/ipe-wiki/blob/master/images/Feedlinks_in_road_networks.pdf">Feedlinks for road networks"</a><br />
+ <tr>
+  <th width="24%"><img src="/otfried/ipe-wiki/blob/master/images/Tsp.png" width=160px /></th>
+  <th width="24%"><img src="/otfried/ipe-wiki/blob/master/images/Closestpair-by-divideandconquer.png" width=160px /></th>
+  <th width="24%"><img src="/otfried/ipe-wiki/blob/master/images/Peeling_meshed_potatoes.png" width=160px /></th>
+</tr>
+<tr>	
+ <td><a href="/otfried/ipe-wiki/blob/master/images/Tsp.pdf">"The Traveling Salesman Problem under squared Euclidean distances"</a><br />
+(talk given at <a href="http://stacs.loria.fr/">STACS 2010</a> by Alexander Wolff)</td>
+ <td><a href="/otfried/ipe-wiki/blob/master/images/Closestpair-by-divideandconquer.pdf">"Closest pair by divide and conquer"</a><br />
+	(lecture by Alexander Wolff; in German)</td>
+ <td><a href="/otfried/ipe-wiki/blob/master/images/Peeling_meshed_potatoes.pdf">"Peeling meshed potatoes"</a><br />
+(talk by Maarten Löffler)</td>
+</tr>
+<tr>
+ <td><img src="/otfried/ipe-wiki/blob/master/images/Mlcm-talk.png" width=160px /></td>
+ <td><img src="/otfried/ipe-wiki/blob/master/images/Fuzzy_flow.png" width=160px /></td>
+ <td><img src="/otfried/ipe-wiki/blob/master/images/Colour-patterns.png" width=160px /></td>
+</tr>
+<tr>	
+ <td><a href="/otfried/ipe-wiki/blob/master/images/Mlcm-talk.pdf">"An improved algorithm for the metro-line crossing minimization problem"</a><br />
+(talk given at <a href="http://facweb.cs.depaul.edu/gd2009/gd2009.asp">GD 2009</a> by Martin Nöllenburg)</td>
+ <td><a href="/otfried/ipe-wiki/blob/master/images/Fuzzy_flow.pdf">"Flow Computations on Imprecise Terrains"</a><br />
+(talk given at <a href="http://eurocg11.inf.ethz.ch/">EuroCG 2011</a> by Anne Driemel)</td>
+ <td><a href="/otfried/ipe-wiki/blob/master/images/Colour-patterns.pdf">"Colour patterns [...] of rectangular subdivisions"</a><br />
+ (talk given at <a href="http://eurocg08.loria.fr/">EuroCG 2008</a> by Herman Haverkort)</td>
+</tr>
+<tr>
+ <td><img src="/otfried/ipe-wiki/blob/master/images/Feedlinks_in_road_networks.png" width=160px /></td>
+</tr>
+<tr>
+ <td><a href="/otfried/ipe-wiki/blob/master/images/Feedlinks_in_road_networks.pdf">Feedlinks for road networks"</a><br />
 			(talk by Maarten Löffler; watch this with Acrobat reader in full-screen mode!)</td>
-	</tr>
-	<tr>
-		<td><img src="/otfried/ipe-wiki/blob/master/images/Mlcm-talk.png" width=160px /></td>
-		<td><img src="/otfried/ipe-wiki/blob/master/images/Fuzzy_flow.png" width=160px /></td>
-		<td><img src="/otfried/ipe-wiki/blob/master/images/Colour-patterns.png" width=160px /></td>
-	</tr>
-	<tr>	
-		<td><a href="/otfried/ipe-wiki/blob/master/images/Mlcm-talk.pdf">"An improved algorithm for the metro-line crossing minimization problem"</a><br />
-			(talk given at <a href="http://facweb.cs.depaul.edu/gd2009/gd2009.asp">GD 2009</a> by Martin Nöllenburg)</td>
-		<td><a href="/otfried/ipe-wiki/blob/master/images/Fuzzy_flow.pdf">"Flow Computations on Imprecise Terrains"</a><br />
-			(talk given at <a href="http://eurocg11.inf.ethz.ch/">EuroCG 2011</a> by Anne Driemel)</td>
-		<td><a href="/otfried/ipe-wiki/blob/master/images/Colour-patterns.pdf">"Colour patterns [...] of rectangular subdivisions"</a><br />
-			(talk given at <a href="http://eurocg08.loria.fr/">EuroCG 2008</a> by Herman Haverkort)</td>
-	</tr>
+</tr>
+
 </table>
 (Add your stuff here)
 
 ##Posters##
 
 <table>
-	<tr>
-		<th width="48%" ><img src="/otfried/ipe-wiki/blob/master/images/RAC-PSE-preview.png" width=160px /></th>
-		<th width="48%" ><img src="/otfried/ipe-wiki/blob/master/images/RacSim-preview.png" width=160px /></th>
-	</tr>
-	<tr>	
-		<td><a href="/otfried/ipe-wiki/blob/master/images/RAC-PSE.pdf">"Drawing Graphs with Vertices at Specified Points and Crossings at Large Angles"</a><br />
-			(Poster presented at <a href="http://www.win.tue.nl/GD2011/">GD 2011</a> by Martin Fink)</td>
-		<td><a href="/otfried/ipe-wiki/blob/master/images/RacSim.pdf">"Simultaneous Drawing of Planar Graphs with Right-Angle Crossings and Few Bends"</a><br />
-			(Poster presented at <a href="http://gd2014.informatik.uni-wuerzburg.de/">GD 2014</a> by Philipp Kindermann)</td>
-	</tr>
-
-	<tr>
-		<th width="48%" ><img src="PIGRA_Poster/attachment/pigra-poster.svg" width=160px /></th>
-		<th width="48%"></th>
-	</tr>
-	<tr>	
-		<td><a href="PIGRA Poster">"PIGRA - A Tool for Pixelated Graph Representations"</a><br />
-			(Poster presented at <a href="http://gd2014.informatik.uni-wuerzburg.de/">GD 2014</a> by Benjamin Niedermann)</td>
-		<td></td>
-	</tr>
+<tr>
+ <th width="48%" ><img src="/otfried/ipe-wiki/blob/master/images/RAC-PSE-preview.png" width=160px /></th>
+ <th width="48%" ><img src="/otfried/ipe-wiki/blob/master/images/RacSim-preview.png" width=160px /></th>
+</tr>
+<tr>	
+ <td><a href="/otfried/ipe-wiki/blob/master/images/RAC-PSE.pdf">"Drawing Graphs with Vertices at Specified Points and Crossings at Large Angles"</a><br />
+(Poster presented at <a href="http://www.win.tue.nl/GD2011/">GD 2011</a> by Martin Fink)</td>
+ <td><a href="/otfried/ipe-wiki/blob/master/images/RacSim.pdf">"Simultaneous Drawing of Planar Graphs with Right-Angle Crossings and Few Bends"</a><br />
+(Poster presented at <a href="http://gd2014.informatik.uni-wuerzburg.de/">GD 2014</a> by Philipp Kindermann)</td>
+</tr>
+<tr>
+ <th width="48%" ><img src="/otfried/ipe-wiki/blob/master/pigra-poster/pigra-poster.png" width=160px /></th>
+ <th width="48%"></th>
+</tr>
+<tr>	
+ <td><a href="PIGRA Poster">"PIGRA - A Tool for Pixelated Graph Representations"</a><br />
+(Poster presented at <a href="http://gd2014.informatik.uni-wuerzburg.de/">GD 2014</a> by Benjamin Niedermann)</td>
+ <td>
+ </td>
+</tr>
 </table>
 
 (Add your stuff here)
