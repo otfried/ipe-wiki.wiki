@@ -11,11 +11,8 @@ Ipelets that you may wish to install.
   provides some page numbering features that are not covered by the
   built in page numbering mechanism of Ipe.
 
-* **IpePlots** is an ipelet to plot functions and to create parametric
-    plots.  The ipelet is
-    [here](http://www6.svsu.edu/~jhlavace/ipeplots/ipeplots.tar.bz2),
-    the [manual](http://www6.svsu.edu/~jhlavace/ipeplots/manual.pdf)
-    separately available.
+* [IpePlots](/lahvak/ipeplots) is an ipelet to plot functions and to create parametric
+    plots.  It comes with a manual.
  
 * The [Graph Ipelet](/otfried/ipelets/tree/master/graph) helps when
   drawing graphs: you can move vertices (and edges will follow) or
@@ -36,3 +33,4 @@ Ipelets that you may wish to install.
   diagram](http://www.inf.fu-berlin.de/inst/ag-ti/people/rote/Software/ipelets.html)
   (by Guenter Rote)
 
+* An ipelet for making linear gradients was posted on the [mailing list](http://lists.science.uu.nl/pipermail/ipe-discuss/2015-July/001646.html)
