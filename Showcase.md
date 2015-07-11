@@ -29,7 +29,7 @@
 
 ##Figures##
 
-* A library of figures: <http://melusine.eu.org/lab/ipe> (by Gwenaël Cléon)
+* A library of figures: <http://melusine.eu.org/lab/ipe> (by Gwenaël Cléon) (unfortunately not updated for a long time and still in Ipe 6 format)
 <table>
 <tr>
 <th width="24%"><img src="/otfried/ipe-wiki/blob/master/images/concentric_conductors.png" width=160px /></th>
