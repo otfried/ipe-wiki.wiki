@@ -10,7 +10,13 @@ library](http://www.qhull.org).
 
 The Windows binary distribution already contains this Ipelet.
 
-Under Ubuntu, just install the package **libqhull-dev**, go into
+On Linux, you can include this ipelet during the Ipe compilation by installing the package **libqhull-dev**, and setting
+
+    export IPEQVORONOI=1
+
+before compiling Ipe.  **make** and **make install** will then include the ipelet.
+
+To compile it separately, install the package **libqhull-dev**, go into
 directory *src/ipelets/qvoronoi* of the Ipe distribution, call 
 
     $ make IPEPREFIX=/usr/local
