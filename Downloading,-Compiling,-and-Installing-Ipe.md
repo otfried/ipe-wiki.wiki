@@ -106,16 +106,16 @@ The following step-by-step guide describes how to compile Ipe 7.1.8 under Window
 6. Start the MSYS shell by running C:\MinGW\msys\1.0\msys.bat.
 7. Enable the Win-builds toolchain by typing
 
-    source /opt/windows_32/bin/win-builds-switch
+        source /opt/windows_32/bin/win-builds-switch
 
 8. Change into the Ipe directory and apply the patch:
 
-    cd /home/ipe-7.1.8
-    patch -p0 < ipe-7.1.8-compile-on-windows.diff
+        cd /home/ipe-7.1.8
+        patch -p0 < ipe-7.1.8-compile-on-windows.diff
 
 9. Compile Ipe:
 
-   cd src
-   make
+        cd src
+        make
 
 10. The resulting binaries are now in /home/ipe-7.1.8/mingw/bin. You will need lua52.dll from C:\MinGW\msys\1.0\opt\lua52 as well as libcairo-2.dll, libgcc_s_sjlj-1.dll, libwinpthread-1.dll, libfontconfig-1.dll, libexpat-1.dll, libfreetype-6.dll, libpng14-14.dll, libz-1.dll, libpixman-1-0.dll, libstdc++-6.dll, libjpeg-9.dll from C:\MinGW\msys\1.0\opt\windows_32\bin to run these binaries.
