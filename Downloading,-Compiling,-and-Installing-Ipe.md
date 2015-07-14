@@ -98,10 +98,11 @@ The following step-by-step guide describes how to compile Ipe 7.1.8 under Window
 3. Download Lua 5.2.x Windows x86 DLL and Includes: <http://luabinaries.sourceforge.net/download.html>. Extract the file to C:\MinGW\msys\1.0\opt\lua52.
 4. Download the Ipe 7.1.8 source code and extract it to C:\MinGW\msys\1.0\home.
 5. Download the patch <http://www.chzsoft.de/storage/ipe-7.1.8-compile-on-windows.diff> and save it in C:\MinGW\msys\1.0\home. This fixes several issues with the compilation of Ipe 7.1.8 under Windows:
-* Add ipe.exe.manifest erroneously omitted from the source distribution.
-* Use libjpeg instead of TurboJPEG for the Windows version as well.
-* Fix code so that gestures can be used under Windows 7 and above but the resulting binary still runs under Windows XP and Vista.
-* Adapt paths in the Makefile to this tutorial.
+    * Add ipe.exe.manifest erroneously omitted from the source distribution.
+    * Use libjpeg instead of TurboJPEG for the Windows version as well.
+    * Fix code so that gestures can be used under Windows 7 and above but the resulting binary still runs under Windows XP and Vista.
+    * Adapt paths in the Makefile to this tutorial.
+
 6. Start the MSYS shell by running C:\MinGW\msys\1.0\msys.bat.
 7. Enable the Win-builds toolchain by typing
 
