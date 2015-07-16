@@ -27,3 +27,7 @@
 ##Creating presentations)##
 
 * [Presentations](Presentations)
+
+##Putting an Ipe animation into your Latex article##
+
+* See [Sariel's explanations](http://sarielhp.org/blog/?p=8937)
