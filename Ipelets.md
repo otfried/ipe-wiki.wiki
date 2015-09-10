@@ -19,7 +19,7 @@ Ipelets that you may wish to install.
   shorten edges (such that arrow heads touch vertex disks).
 
 * [Ipelets providing access to many CGAL
-  functions](http://www.cgal.org/Pkg/Ipelets)
+  functions](http://www.cgal.org/Pkg/CGALIpelets)
 
 * [qvoronoi](QVoronoi) is an Ipelet to compute Voronoi diagrams, Order-2 and
     Order-3 Voronoi diagrams, Delaunay triangulations, and
