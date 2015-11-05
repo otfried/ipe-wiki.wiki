@@ -13,8 +13,7 @@ Your next stop for support is this __Wiki__ - you are in the right place!
 If you need help compiling or using Ipe, please post on the [Ipe
 discussion list](http://lists.science.uu.nl/mailman/listinfo/ipe-discuss).
 
-If you have found a bug in Ipe, please go to [Ipe
-bugzilla](http://ipe.otfried.org/bugzilla.html).  Verify that the bug
+If you have found a bug in Ipe, please go to [Ipe-issues](https://github.com/otfried/ipe-issues/issues).  Verify that the bug
 has not been reported before, and file a bug report. (If the bug has
 been reported before but is not fixed yet, you can add additional
 information to the existing bug report that would help solve the
