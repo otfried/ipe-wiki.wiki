@@ -35,11 +35,11 @@ This package is maintained by Radomir Cernoch.
 
 Download and uncompress the file with the source code (I will assume
 it is in the folder ipe). Then, type the following commands.  (Change
-7.x.y to the current Ipe version, e.g. 7.1.8.)
+7.x.y to the current Ipe version, e.g. 7.1.10.)
 
-    $ sudo apt-get install checkinstall zlib1g-dev libqt4-dev
+    $ sudo apt-get install checkinstall zlib1g-dev qtbase5-dev qtbase5-dev-tools
     $ sudo apt-get install libfreetype6-dev libcairo2-dev libjpeg8-dev
-    $ sudo apt-get install liblua5.2-dev gsfonts
+    $ sudo apt-get install libpng12-dev liblua5.2-dev gsfonts
     $ cd ./src
     $ make IPEPREFIX=/usr/local IPE_USE_ICONV=-DIPE_USE_ICONV
     $ sudo checkinstall --pkgname=ipe --pkgversion=7.x.y --backup=no \
