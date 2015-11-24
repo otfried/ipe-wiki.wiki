@@ -4,11 +4,11 @@ Binary Ipe packages are available for a number of platforms:
 
 ##Windows##
 
-A Windows package for Ipe is available from the [homepage](http://ipe.otfried/org).
+A Windows package for Ipe is available from the [homepage](http://ipe.otfried.org).
 
 ##Mac OS X##
 
-A Mac OS X app for Ipe is available from the [homepage](http://ipe.otfried/org).
+A Mac OS X app for Ipe is available from the [homepage](http://ipe.otfried.org).
 
 ##Debian and Ubuntu##
 
