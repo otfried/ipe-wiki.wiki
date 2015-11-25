@@ -31,16 +31,19 @@ This package is maintained by Radomir Cernoch.
 
 ##Linux##
 
-###Ubuntu###
+###Debian, Ubuntu, Mint###
 
 Download and uncompress the file with the source code (I will assume
 it is in the folder ipe). Then, type the following commands.  (Change
 7.x.y to the current Ipe version, e.g. 7.1.10.)
 
+Some systems do not have `qtbase5-dev-tools`, but have the `moc` tool anyway.
+
     $ sudo apt-get install checkinstall zlib1g-dev qtbase5-dev qtbase5-dev-tools
     $ sudo apt-get install libfreetype6-dev libcairo2-dev libjpeg8-dev
     $ sudo apt-get install libpng12-dev liblua5.2-dev gsfonts
     $ cd ./src
+    $ export QT_SELECT=5
     $ make IPEPREFIX=/usr/local IPE_USE_ICONV=-DIPE_USE_ICONV
     $ sudo checkinstall --pkgname=ipe --pkgversion=7.x.y --backup=no \
     	 --fstrans=no --default make install IPEPREFIX=/usr/local
@@ -49,6 +52,27 @@ it is in the folder ipe). Then, type the following commands.  (Change
     $ sudo ldconfig
 
 Finally, you might add a menu item pointing to /usr/local/bin/ipe.
+
+###Debian, Ubuntu, Mint with Qt 4###
+
+You can still compile Ipe with Qt 4, and that may be better on an older system or if all your other apps use Qt 4.
+
+Install the package `libqt4-dev`.
+
+Change the settings for `QT_CFLAGS` and `QT_LIBS` in *src/config.mak* for Qt 4:
+
+```
+QT_CFLAGS     ?= $(shell pkg-config --cflags QtGui QtCore)
+QT_LIBS       ?= $(shell pkg-config --libs QtGui QtCore)
+```
+
+You may also need to change the `moc` program to run the one for Qt4. (You can check with `moc -v`, it should display version `4.x.y`.)  If `moc` alone doesn't work, try setting the environment variable `QT_SELECT` to 4, e.g. like this in bash:
+
+```
+export QT_SELECT=4
+```
+(Check again with `moc -v`.)  Your `moc` may also be called `moc-qt4`.  
+
 
 ###Fedora###
 
@@ -70,24 +94,16 @@ If you have yaourt installed:
 
     yaourt -S ipe --noconfirm
 
-In the future, when ipe is in community repository, then it would be
-possible to always do
-
-    pacman -S ipe
-
-(This is not possible yet. So please vote for it to happen at
-http://aur.archlinux.org/packages.php?ID=7971)
 
 ##Mac OSX##
 
-See the instructions in the *install.txt* file in the source distribution 
-
-.. or, using MacPorts, just do
+If you use Macports, you can just say
 
     sudo port install ipe
 
-(you may need to clean up files from a previous non-macports
-installation first)
+(you may need to clean up files from a previous non-macports installation first).
+
+Otherwise, see the instructions in the *install.txt* file in the source distribution 
 
 ##Windows##
 
