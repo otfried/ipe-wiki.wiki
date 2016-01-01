@@ -41,14 +41,12 @@ Some systems do not have `qtbase5-dev-tools`, but have the `moc` tool anyway.
 
     $ sudo apt-get install checkinstall zlib1g-dev qtbase5-dev qtbase5-dev-tools
     $ sudo apt-get install libfreetype6-dev libcairo2-dev libjpeg8-dev
-    $ sudo apt-get install libpng12-dev liblua5.2-dev gsfonts
+    $ sudo apt-get install libpng12-dev liblua5.2-dev
     $ cd ./src
     $ export QT_SELECT=5
-    $ make IPEPREFIX=/usr/local IPE_USE_ICONV=-DIPE_USE_ICONV
+    $ make IPEPREFIX=/usr/local
     $ sudo checkinstall --pkgname=ipe --pkgversion=7.x.y --backup=no \
     	 --fstrans=no --default make install IPEPREFIX=/usr/local
-    $ sudo cp ../fontmaps/gsfonts-fontmap.xml \
-      	    /usr/local/share/ipe/7.x.y/fontmap.xml
     $ sudo ldconfig
 
 Finally, you might add a menu item pointing to /usr/local/bin/ipe.
@@ -97,13 +95,15 @@ If you have yaourt installed:
 
 ##Mac OSX##
 
+Since Ipe 7.2.1, the Ipe app available on the Ipe homepage is a small download and fully self-contained.  Most Ipe users should use this rather than trying to compile Ipe themselves.
+
 If you use Macports, you can just say
 
     sudo port install ipe
 
 (you may need to clean up files from a previous non-macports installation first).
 
-Otherwise, see the instructions in the *install.txt* file in the source distribution 
+Otherwise, see the instructions in the *macos.txt* file in the source distribution 
 
 ##Windows##
 
