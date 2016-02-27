@@ -78,13 +78,21 @@ Download and uncompress the file with the source code (I will assume
 it is in the folder ipe). Then, type the following commands. Commands
 started with # should be typed as root.
 
-    # yum -y install cairo-devel qt-devel lua-devel gcc gcc-c++
+    # yum -y install cairo-devel qt-devel lua-devel gcc gcc-c++ 
     $ cd ipe/src
     $ make IPEPREFIX=/usr/local
     # make install IPEPREFIX=/usr/local
     # echo /usr/local/lib/ >/etc/ld.so.conf.d/ipe7.conf
     # ldconfig
     $ ipe
+
+####Fedora 23####
+
+In addition to the above steps, there were a few other things I had to do before running make.
+
+    ln -s /usr/lib/pkgconfig/lua.pc /usr/lib/pkgconfig/lua5.2.pc
+    dnf install libjpeg-turbo-devel qt5-qtbase-devel                
+    PATH=$PATH:/usr/lib/qt5/bin                                     #`moc` missing from path
 
 ###Archlinux###
 
