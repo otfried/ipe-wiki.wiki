@@ -24,7 +24,7 @@
 
 * [Change mouse behaviour](Mouse)
 
-##Creating presentations)##
+##Creating presentations##
 
 * [Presentations](Presentations)
 
