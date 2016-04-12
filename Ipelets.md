@@ -35,4 +35,4 @@ Ipelets that you may wish to install.
 
 * An ipelet for making linear gradients was posted on the [mailing list](http://lists.science.uu.nl/pipermail/ipe-discuss/2015-July/001646.html)
 
-* [Simplify Path](/phkindermann/ipe-simplify) is an Ipelet to remove points from a path based on their distance, for example to get a good approximate drawing of a hand-drawn path.
+* [Simplify Path](/phkindermann/ipe-simplify) is an Ipelet to remove points from a path while retaining the shape, for example to get a good approximate drawing of a hand-drawn path.
