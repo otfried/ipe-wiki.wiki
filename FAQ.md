@@ -25,6 +25,23 @@ or even send email to the author.  But please note that he hardly ever
 replies directly to Email about Ipe (he has a day job and many
 demanding students to advise).
 
+Ipe doesn't work correctly on Ubuntu
+------------------------------------
+
+Several users reported problems with Ipe when compiled with Qt5 and running on Ubuntu, in particular when not using the Unity environment (but GNOME etc.).
+
+One symptom is that some keyboard shortcuts do not work.   Another symptom is that the menu bar does not appear.
+
+One solution is to compile with Qt4, see https://github.com/otfried/ipe-wiki/wiki/Downloading,%20Compiling,%20and%20Installing%20Ipe (the section "Debian, Ubuntu, Mint with Qt 4").
+
+Another solution is to remove the package `appmenu-qt5`, like this:
+
+```
+sudo apt-get remove appmenu-qt5
+```
+
+For more information, see https://github.com/otfried/ipe-issues/issues/42, https://github.com/otfried/ipe-issues/issues/29, and https://bugs.launchpad.net/ubuntu/+source/appmenu-qt5/+bug/1307619.
+
 I want more/other choices for colors!
 --------------------------------------------------------
 
