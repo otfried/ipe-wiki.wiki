@@ -4,13 +4,6 @@ The Ipe distribution already includes a few Ipelets (such as *Insert
 image* and *Align*) that are essential for using Ipe.  Here are other
 Ipelets that you may wish to install.
 
-* The [Decorator Ipelet](/otfried/ipelets/tree/master/decorator) lets
-  you decorate your objects.
-
-* The [Pagenumbers Ipelet](/otfried/ipelets/tree/master/pagenumbers)
-  provides some page numbering features that are not covered by the
-  built in page numbering mechanism of Ipe.
-
 * [IpePlots](/lahvak/ipeplots) is an ipelet to plot functions and to create parametric
     plots.  It comes with a manual.
  
@@ -36,3 +29,12 @@ Ipelets that you may wish to install.
 * An ipelet for making linear gradients was posted on the [mailing list](http://lists.science.uu.nl/pipermail/ipe-discuss/2015-July/001646.html)
 
 * [Simplify](/phkindermann/ipe-simplify) is an Ipelet to remove points from a path while retaining the shape, for example to get a good approximate drawing of a hand-drawn path; it can also approximate paths by splines.
+
+The following ipelets were made at least partially obsolete by new functionality in Ipe 7.2.5:
+
+* The [Decorator Ipelet](/otfried/ipelets/tree/master/decorator) lets
+  you decorate your objects.
+
+* The [Pagenumbers Ipelet](/otfried/ipelets/tree/master/pagenumbers)
+  provides some page numbering features that are not covered by the
+  built in page numbering mechanism of Ipe.
