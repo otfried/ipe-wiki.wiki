@@ -32,9 +32,11 @@ Several users reported problems with Ipe when compiled with Qt5 and running on U
 
 One symptom is that some keyboard shortcuts do not work.   Another symptom is that the menu bar does not appear.
 
-One solution is to compile with Qt4, see https://github.com/otfried/ipe-wiki/wiki/Downloading,%20Compiling,%20and%20Installing%20Ipe (the section "Debian, Ubuntu, Mint with Qt 4").
+This is a known bug in the `appmenu-qt5` component in Ubuntu.  There is a workaround:  set the environment variable `QT_QPA_PLATFORMTHEME` to the empty string before starting Ipe. (See http://askubuntu.com/questions/742127/ctrl-shortcuts-not-working-in-vlc.)
 
-Another solution is to remove the package `appmenu-qt5`, like this:
+Another solution is to compile with Qt4, see https://github.com/otfried/ipe-wiki/wiki/Downloading,%20Compiling,%20and%20Installing%20Ipe#debian-ubuntu-mint-with-qt-4.
+
+A more drastic solution is to simply remove the package `appmenu-qt5`, like this:
 
 ```
 sudo apt-get remove appmenu-qt5
