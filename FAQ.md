@@ -44,6 +44,13 @@ sudo apt-get remove appmenu-qt5
 
 For more information, see https://github.com/otfried/ipe-issues/issues/42, https://github.com/otfried/ipe-issues/issues/29, and https://bugs.launchpad.net/ubuntu/+source/appmenu-qt5/+bug/1307619.
 
+
+How do I run Ipe on a HiDPI display?
+--------------------------------------------------------
+
+Ipe currently doesn't adapt to high-resolution displays automatically on Windows and Unix.  To run Ipe on such a display, set the preferences `prefs.ui_scale` and `prefs.toolbar_scale` (see *Customizing Ipe* in the [manual](http://ipe.otfried.org/manual/manual.html)).
+
+
 I want more/other choices for colors!
 --------------------------------------------------------
 
@@ -63,7 +70,7 @@ When you click on a line, the line attributes (thickness, arrow head
 etc.) don't update in the __Properties__ - they remain as they were
 set.
 
-In Microsoft software like Word the user interface would pick up the
+In Microsoft software like Word the user interface automatically picks up the
 settings from the current spot in the document. I don't like this
 behavior, and Ipe won't adopt this.  It would cause users to
 inadvertently reuse the properties of objects they had previously
@@ -74,6 +81,8 @@ Note that this is not a problem in, say, Microsoft Word: When you
 click somewhere to start typing text, the toolbar will revert to the
 settings active at this spot of the document.  This 'reverting'
 wouldn't be possible in Ipe.
+
+You can, however, copy object properties from an object to the user interface and from there to other objects with the operations *Pick properties* and *Apply properties*.
 
 
 How do I use Ipe figures in beamer?
