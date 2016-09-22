@@ -4,12 +4,15 @@ The Ipe distribution already includes a few Ipelets (such as *Insert
 image* and *Align*) that are essential for using Ipe.  Here are other
 Ipelets that you may wish to install.
 
+* [GraphDrawing](/otfried/ipelets/tree/master/graphdrawing) can automatically lay out a graph.
+
 * [IpePlots](/lahvak/ipeplots) is an ipelet to plot functions and to create parametric
     plots.  It comes with a manual.
  
 * The [Graph Ipelet](/otfried/ipelets/tree/master/graph) helps when
   drawing graphs: you can move vertices (and edges will follow) or
   shorten edges (such that arrow heads touch vertex disks).
+  (The vertex-moving ability is now already available in Ipe 7.2.5.)
 
 * [Ipelets providing access to many CGAL
   functions](http://www.cgal.org/Pkg/CGALIpelets)
