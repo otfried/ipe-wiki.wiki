@@ -10,22 +10,16 @@ A Windows package for Ipe is available from the [homepage](http://ipe.otfried.or
 
 A Mac OS X app for Ipe is available from the [homepage](http://ipe.otfried.org).
 
-##Debian and Ubuntu##
+##Linux##
 
-Ipe is included in Debian and Ubuntu and can be installed by saying
-**apt-get install ipe**.  (You may need to say **apt-get update** first to
-make sure you get the latest version.)
-  
-The [Debian package for Ipe](http://packages.debian.org/src:ipe) is
-maintained by Steve Robbins.  The Ubuntu package is created from the
-Debian package by a Ubuntu packaging team.
+Ipe is included in several Linux distributions, including Debian, Ubuntu, Linux Mint, openSuse, etc. 
 
-##openSuse##
+However, the official repository usually contains a very old version of Ipe.  Do yourself a favour and use the Ipe AppImage instead, available from [bintray](https://bintray.com/otfried/generic/ipe#files/ipe/7.2).  The AppImage requires no installation, no compilation, and no prerequisites except for Latex - and you always have a brand new version of Ipe.
 
-RPM packages for openSuse are available through the [openSUSE build
-service](http://software.opensuse.org/search).
-  
-This package is maintained by Radomir Cernoch.
+Just download the AppImage file and make it executable (e.g. say `chmod 0755 ipe-7.x.y-x86_64.AppImage` on the command line).  
+
+You can then start Ipe by clicking the AppImage.
+
 
 #Compiling and Installing Ipe#
 
@@ -35,13 +29,13 @@ This package is maintained by Radomir Cernoch.
 
 Download and uncompress the file with the source code (I will assume
 it is in the folder ipe). Then, type the following commands.  (Change
-7.x.y to the current Ipe version, e.g. 7.1.10.)
+7.x.y to the current Ipe version, e.g. 7.2.6.)
 
 Some systems do not have `qtbase5-dev-tools`, but have the `moc` tool anyway.
 
     $ sudo apt-get install checkinstall zlib1g-dev qtbase5-dev qtbase5-dev-tools
     $ sudo apt-get install libfreetype6-dev libcairo2-dev libjpeg8-dev
-    $ sudo apt-get install libpng12-dev liblua5.2-dev
+    $ sudo apt-get install libpng12-dev liblua5.3-dev
     $ cd ./src
     $ export QT_SELECT=5
     $ make IPEPREFIX=/usr/local
