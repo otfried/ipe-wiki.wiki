@@ -33,6 +33,8 @@ Ipelets that you may wish to install.
 
 * [Simplify](/phkindermann/ipe-simplify) is an Ipelet to remove points from a path while retaining the shape, for example to get a good approximate drawing of a hand-drawn path; it can also approximate paths by splines.
 
+* [ipe2tikz](/QBobWatson/ipe2tikz) is an ipelet to export readable TikZ code from Ipe, taking advantage of the symbolic styling mechanisms available in both systems.
+
 The following ipelets were made at least partially obsolete by new functionality in Ipe 7.2.5:
 
 * The [Decorator Ipelet](/otfried/ipelets/tree/master/decorator) lets
