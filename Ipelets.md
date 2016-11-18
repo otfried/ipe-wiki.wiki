@@ -35,6 +35,8 @@ Ipelets that you may wish to install.
 
 * [ipe2tikz](/QBobWatson/ipe2tikz) is an ipelet to export readable TikZ code from Ipe, taking advantage of the symbolic styling mechanisms available in both systems.
 
+* [tangentline](/otfried/ipelets/tree/master/tangentlines) is an ipelet to draws tangent line segments between ellipses, circles and markers.
+
 The following ipelets were made at least partially obsolete by new functionality in Ipe 7.2.5:
 
 * The [Decorator Ipelet](/otfried/ipelets/tree/master/decorator) lets
