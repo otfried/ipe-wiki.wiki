@@ -26,8 +26,8 @@ Ipelets that you may wish to install.
   the [Graph Ipelet](Graph_Ipelet).
 
 * [Point matching and free space
-  diagram](http://www.inf.fu-berlin.de/inst/ag-ti/people/rote/Software/ipelets.html)
-  (by Guenter Rote)
+  diagram](http://www.mi.fu-berlin.de/inf/groups/ag-ti/software/ipelets.html)
+  (by Günter Rote)
 
 * An ipelet for making linear gradients was posted on the [mailing list](http://lists.science.uu.nl/pipermail/ipe-discuss/2015-July/001646.html)
 
