@@ -38,6 +38,17 @@
 <th width="24%"><img src="/otfried/ipe-wiki/blob/master/images/prism_min_deviation.png" width=160px /></th>
 </tr>
 </table>
+
+* Many shematic figures in this PhD thesis are created proudly by the ipe software and its matplotlib backend. They can be downloaded (along with my thesis) at <https://bitbucket.org/litianyi/thesis-manuscript>.
+<table>
+<tr>
+<th width="20%"><img src="https://dl.dropboxusercontent.com/u/4509593/Misc/ipe/antiplane.png" width=160px /></th>
+<th width="26%"><img src="https://dl.dropboxusercontent.com/u/4509593/Misc/ipe/elassoftening.png" width=240px /></th>
+<th width="26%"><img src="https://dl.dropboxusercontent.com/u/4509593/Misc/ipe/pacman_gtheta-bw.png" width=240px /></th>
+<th width="26%"><img src="https://dl.dropboxusercontent.com/u/4509593/Misc/ipe/theta.png" width=240px /></th>
+</tr>
+</table>
+
 * (Add your stuff here)
 
 ##Presentations##
