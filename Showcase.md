@@ -39,7 +39,7 @@
 </tr>
 </table>
 
-* Many shematic figures in this PhD thesis are created proudly by the ipe software and its matplotlib backend. They can be downloaded (along with the thesis) at <https://bitbucket.org/litianyi/thesis-manuscript>.
+* Many shematic figures in the PhD thesis of Tianyi Li are created proudly by the ipe software and its matplotlib backend. They can be downloaded (along with the thesis) at <https://bitbucket.org/litianyi/thesis-manuscript>.
 <table>
 <tr>
 <th width="20%"><img src="https://dl.dropboxusercontent.com/u/4509593/Misc/ipe/antiplane.png" width=160px /></th>
