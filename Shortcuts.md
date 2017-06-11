@@ -1,4 +1,4 @@
-#Shortcuts#
+# Shortcuts
 
 Keyboard shortcuts can be changed by putting the configuration in an
 file of extension .lua under .ipe/ipelets (or whatever directory the
