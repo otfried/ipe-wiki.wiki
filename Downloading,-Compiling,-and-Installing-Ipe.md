@@ -1,16 +1,16 @@
-#Downloading Ipe#
+# Downloading Ipe
 
 Binary Ipe packages are available for a number of platforms:
 
-##Windows##
+## Windows
 
 A Windows package for Ipe is available from the [homepage](http://ipe.otfried.org).
 
-##Mac OS X##
+## Mac OS X
 
 A Mac OS X app for Ipe is available from the [homepage](http://ipe.otfried.org).
 
-##Linux##
+## Linux
 
 Ipe is included in several Linux distributions, including Debian, Ubuntu, Linux Mint, openSuse, etc. You can install Ipe through the distribution's package manager.
 
@@ -21,11 +21,11 @@ Just download the AppImage file and make it executable (e.g. say `chmod 0755 ipe
 You can then start Ipe by clicking the AppImage file.
 
 
-#Compiling and Installing Ipe#
+# Compiling and Installing Ipe
 
-##Linux##
+## Linux
 
-###Debian, Ubuntu, Mint###
+### Debian, Ubuntu, Mint
 
 Download and uncompress the file with the source code (I will assume
 it is in the folder ipe). Then, type the following commands.  (Change
@@ -45,7 +45,7 @@ Some systems do not have `qtbase5-dev-tools`, but have the `moc` tool anyway.
 
 Finally, you might add a menu item pointing to /usr/local/bin/ipe.
 
-###Debian, Ubuntu, Mint with Qt 4###
+### Debian, Ubuntu, Mint with Qt 4
 
 You can still compile Ipe with Qt 4, and that may be better on an older system or if all your other apps use Qt 4.
 
@@ -66,7 +66,7 @@ export QT_SELECT=4
 (Check again with `moc -v`.)  Your `moc` may also be called `moc-qt4`.  
 
 
-###Fedora###
+### Fedora
 
 Download and uncompress the file with the source code (I will assume
 it is in the folder ipe). Then, type the following commands. Commands
@@ -80,7 +80,7 @@ started with # should be typed as root.
     # ldconfig
     $ ipe
 
-####Fedora 23####
+#### Fedora 23
 
 In addition to the above steps, there were a few other things I had to do before running make.
 
@@ -88,14 +88,14 @@ In addition to the above steps, there were a few other things I had to do before
     dnf install libjpeg-turbo-devel qt5-qtbase-devel                
     PATH=$PATH:/usr/lib/qt5/bin                                     #`moc` missing from path
 
-###Archlinux###
+### Archlinux
 
 If you have yaourt installed:
 
     yaourt -S ipe --noconfirm
 
 
-##Mac OSX##
+## Mac OSX
 
 Since Ipe 7.2.1, the Ipe app available on the Ipe homepage is a small download and fully self-contained.  Most Ipe users should use this rather than trying to compile Ipe themselves.
 
@@ -107,7 +107,7 @@ If you use Macports, you can just say
 
 Otherwise, see the instructions in the *macos.txt* file in the source distribution 
 
-##Windows##
+## Windows
 
 The following step-by-step guide describes how to compile Ipe 7.1.8 under Windows.
 
