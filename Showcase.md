@@ -1,4 +1,4 @@
-##New features in Ipe 7##
+## New features in Ipe 7
 
 * You can convert SVG images to Ipe format using **svgtoipe**.  (Example: [original SVG](http://tavmjong.free.fr/INKSCAPE/DRAWINGS/), [Ipe version](/otfried/ipe-wiki/blob/master/images/Dragonfly.pdf), [PNG version](/otfried/ipe-wiki/blob/master/images/Dragonfly.png).)
 
@@ -27,7 +27,7 @@
   ![arrows (png)](/otfried/ipe-wiki/blob/master/images/Arrows1.png).
 
 
-##Figures##
+## Figures
 
 * A library of figures: <http://melusine.eu.org/lab/ipe> (by Gwenaël Cléon) (unfortunately not updated for a long time and still in Ipe 6 format)
 <table>
@@ -39,11 +39,12 @@
 </tr>
 </table>
 
-* Many schematic figures in the PhD thesis of Tianyi Li are created proudly by the ipe software and its matplotlib backend. They can be downloaded (along with the thesis) at <https://bitbucket.org/litianyi/thesis-manuscript>.
+* Many schematic figures in the PhD thesis of Tianyi Li are created proudly using Ipe and the matplotlib backend. They can be downloaded (along with the thesis) at <https://bitbucket.org/litianyi/thesis-manuscript>.
 
+* [Sariel's Ipe gallery](http://sarielhp.org/p/gallery/)
 * (Add your stuff here)
 
-##Presentations##
+## Presentations
 
 <table>
  <tr>
@@ -84,7 +85,7 @@
 </table>
 (Add your stuff here)
 
-##Posters##
+## Posters
 
 <table>
 <tr>
@@ -111,7 +112,7 @@
 
 (Add your stuff here)
 
-##T-shirts##
+## T-shirts
 
 ![T_Shirt](/otfried/ipe-wiki/blob/master/images/Fuzzy_flow_Tshirt_preview.png)<br
 /> ["Flow Computations on Imprecise
