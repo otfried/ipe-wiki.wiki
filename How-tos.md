@@ -1,10 +1,10 @@
-##Integration with other programs##
+## Integration with other programs
 
 * [Matlab figure to Ipe](Matlab)
 
 * [Writing Ipe files in Java](/otfried/ipe-wiki/tree/master/ipedraw)
 
-##Plotting##
+## Plotting
 
 * You can use [Matplotlib](http://matplotlib.org/) to create plots
   directly in Ipe file format, using the [Ipe matplotlib
@@ -12,11 +12,11 @@
 
 * See the [plot ipelets](Ipelets).
 
-##Creating figures##
+## Creating figures
 
 * [Tracing over images](Tracing)
 
-##Customizing Ipe##
+## Customizing Ipe
 
 * [Adding more colours, etc](Editing stylesheets)
 
@@ -24,10 +24,10 @@
 
 * [Change mouse behaviour](Mouse)
 
-##Creating presentations##
+## Creating presentations
 
 * [Presentations](Presentations)
 
-##Putting an Ipe animation into your Latex article##
+## Putting an Ipe animation into your Latex article
 
 * See [Sariel's explanations](http://sarielhp.org/blog/?p=8937)
