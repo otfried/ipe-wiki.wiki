@@ -18,7 +18,7 @@
 
 ## Customizing Ipe
 
-* [Adding more colours, etc](Editing stylesheets)
+* [Adding more colours, etc](Editing-stylesheets)
 
 * [Change keyboard shortcuts](Shortcuts)
 
