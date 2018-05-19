@@ -40,6 +40,8 @@ Ipelets that you may wish to install.
 
 * [polyfillet](/AndrewMartchenko/my-ipelets/tree/master/polyfillet) is an ipelet to creates circular fillets in polylines or polygons
 
+* [quickstyles](/andreschulz/ipe_quickstyles) is an ipelet that lets you quickly define and select styles using hotkeys
+
 The following ipelets were made at least partially obsolete by new functionality in Ipe 7.2.5:
 
 * The [Decorator Ipelet](/otfried/ipelets/tree/master/decorator) lets
