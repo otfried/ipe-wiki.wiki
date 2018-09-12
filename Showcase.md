@@ -42,6 +42,21 @@
 * Many schematic figures in the PhD thesis of Tianyi Li are created proudly using Ipe and the matplotlib backend. They can be downloaded (along with the thesis) at <https://bitbucket.org/litianyi/thesis-manuscript>.
 
 * [Sariel's Ipe gallery](http://sarielhp.org/p/gallery/)
+* [Tungsteno](http://tungsteno.io/)'s [IPE Images Repository](https://github.com/TungstenHub/tngt-ipe)
+<table>
+<tr>
+<th width="24%"><img src="https://cdn.rawgit.com/TungstenHub/tngt-ipe/master/svg/triangular_billiard.svg" width=160px /></th>
+<th width="24%"><img src="https://cdn.rawgit.com/TungstenHub/tngt-ipe/master/svg/sphere_chart.svg" width=160px /></th>
+<th width="24%"><img src="https://cdn.rawgit.com/TungstenHub/tngt-ipe/master/svg/homotopic_maps_relative.svg" width=160px /></th>
+<th width="24%"><img src="https://cdn.rawgit.com/TungstenHub/tngt-ipe/master/svg/blackboard_bend_corridor_slope.svg" width=160px /></th>
+</tr>
+<tr>
+<th width="24%"><img src="https://cdn.rawgit.com/TungstenHub/tngt-ipe/master/svg/surface_multiple_gluing.svg" width=160px /></th>
+<th width="24%"><img src="https://cdn.rawgit.com/TungstenHub/tngt-ipe/master/svg/heptadecagon_basis.svg" width=160px /></th>
+<th width="24%"><img src="https://cdn.rawgit.com/TungstenHub/tngt-ipe/master/svg/projective_plane_mobius_disc_decomposition.svg" width=160px /></th>
+<th width="24%"><img src="https://cdn.rawgit.com/TungstenHub/tngt-ipe/master/svg/touching_circles_solution.svg" width=160px /></th>
+</tr>
+</table>
 * (Add your stuff here)
 
 ## Presentations
