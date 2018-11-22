@@ -4,6 +4,8 @@
 
 * [Writing Ipe files in Java](/otfried/ipe-wiki/tree/master/ipedraw)
 
+* [Writing Ipe files in C#](https://github.com/IGNF/ContinuousGeneralisation/blob/master/ContinuousGeneralizer/MorphingClass/CUtility/CIpeDraw.cs)
+
 ## Plotting
 
 * You can use [Matplotlib](http://matplotlib.org/) to create plots
