@@ -97,15 +97,7 @@ If you have yaourt installed:
 
 ## Mac OSX
 
-Since Ipe 7.2.1, the Ipe app available on the Ipe homepage is a small download and fully self-contained.  Most Ipe users should use this rather than trying to compile Ipe themselves.
-
-If you use Macports, you can just say
-
-    sudo port install ipe
-
-(you may need to clean up files from a previous non-macports installation first).
-
-Otherwise, see the instructions in the *macos.txt* file in the source distribution 
+Since Ipe 7.2.1, the Ipe app available on the Ipe homepage is a small download and fully self-contained.  Most Ipe users should use this rather than trying to compile Ipe themselves. Otherwise, see the instructions in the *macos.txt* file in the source distribution.
 
 ## Windows
 
