@@ -94,6 +94,11 @@ If you have yaourt installed:
 
     yaourt -S ipe --noconfirm
 
+### Nix / NixOS
+
+Use the packaged derivation from [nixpkgs](https://github.com/NixOS/nixpkgs/blob/1c6bdbc766e975b8ccd9b52e08d932e564ece1d8/pkgs/applications/graphics/ipe/default.nix#L36) : 
+	
+	nix-env -iA nixos.ipe
 
 ## Mac OSX
 
