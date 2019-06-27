@@ -3,8 +3,8 @@
 In order to simply create nice Ipe PDFs from Matlab figures we need to write a script that does the following:
 
 1. Save the figure as a PDF.
-* Crop the PDF (matlab gets this totally wrong). (Update: Actually I think this step isn't necessary)
-* Convert the generic PDF to an Ipe-compatible PDF using pdf2ipe.
+2. [_Optional?_] Crop the PDF (matlab gets this totally wrong).
+3. Convert the generic PDF to an Ipe-compatible PDF using pdf2ipe.
 
 ## Saving the figure as a PDF
 
