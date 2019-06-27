@@ -1,4 +1,4 @@
-#Creating Ipe documents from Matlab figures#
+# Creating Ipe documents from Matlab figures
 
 In order to simply create nice Ipe PDFs from Matlab figures we need to write a script that does the following:
 
@@ -6,7 +6,7 @@ In order to simply create nice Ipe PDFs from Matlab figures we need to write a s
 * Crop the PDF (matlab gets this totally wrong). (Update: Actually I think this step isn't necessary)
 * Convert the generic PDF to an Ipe-compatible PDF using pdf2ipe.
 
-##Saving the figure as a PDF##
+## Saving the figure as a PDF
 
 The code is fairly simple. Save the following file in your path. If you get really bad JPEG artifacts in your PDFs follow the instructions linked in the code.
 
@@ -40,7 +40,7 @@ PDFtoIpe(filename); % Convert to Ipe-compatible PDF.
 end
 ~~~~~~~~
 
-##Cropping the PDF##
+## Cropping the PDF
 
 You need pdfcrop.pl in your path. This should be done already (I think) if you have matlab and miktex installed correctly. Here's the code that calls it. Save this file in your path.
 
@@ -62,7 +62,7 @@ movefile([pdffile '-crop.pdf'], [pdffile '.pdf']);
 end
 ~~~~~~~~
 
-##Converting the PDF to an Ipe-compatible file##
+## Converting the PDF to an Ipe-compatible file
 
 Finally add this file to your path. Be sure to change the code to point to the location of your pdf2ipe program.
 
