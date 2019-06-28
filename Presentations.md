@@ -1,6 +1,6 @@
 Ipe is *perfect* for making presentations. You can insert PNG/BMP/JPEG/EPS/PDF images (with ipelets), insert LaTeX equations, add annotations (lines, arrows, circles, etc.) easily.
 
-#Background#
+# Background
 
 If your document's stylesheets define a symbol named **Background**,
 it will be displayed automatically on all pages. You can create and
@@ -28,7 +28,7 @@ See the [manual
 page](http://ipe.otfried.org/manual/manual_27.html). You can create
 and use symbols using the **Symbols** ipelet.
 
-#Page Numbering#
+# Page Numbering
 
 You can turn the page numbering on by checking Edit -> Document
 Properties -> Number Pages.
@@ -78,7 +78,7 @@ For SVG files, there is a program that converts it to Ipe format,
 which can then be included.
 
 
-#Printing Notes#
+# Printing Notes
 
 Suppose you want to print notes for your presentation. If what you
 want is to print everything that can be seen on screen but use the
@@ -154,4 +154,4 @@ change its permission to 700 (executable), then run
 
     ipe-weed inputfile output.pdf
 
-where inputfile can be any valid ipe file.
+where `inputfile` can be any valid ipe file.
