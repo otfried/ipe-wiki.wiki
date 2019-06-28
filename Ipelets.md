@@ -1,4 +1,4 @@
-#Ipelets#
+# Ipelets
 
 The Ipe distribution already includes a few Ipelets (such as *Insert
 image* and *Align*) that are essential for using Ipe.  Here are other
