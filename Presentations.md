@@ -24,8 +24,7 @@ display of the background symbol, create a layer named "BACKGROUND" on
 the page, and set it to be invisible. Note that the background symbol
 is not shown in Postscript output!
 
-See the [manual
-page](http://ipe.otfried.org/manual/manual_27.html). You can create
+See the [manual page](http://ipe.otfried.org/manual/manual_27.html). You can create
 and use symbols using the **Symbols** ipelet.
 
 # Page Numbering
@@ -52,12 +51,12 @@ The default <pagenumberstyle> is as follows:
 
     <pagenumberstyle pos="10 10" size="10" color="black"/>
 	
-#Boxes#
+# Boxes
 
 Also check out the ipelet for [making presentation
 boxes](/otfried/ipelets/tree/master/decorator).
 
-#Inserting Figures#
+# Inserting Figures
 
 If the image is a bitmap (BMP,PNG,JPEG, etc), it can be inserted using
 "Insert Image".
@@ -84,9 +83,7 @@ Suppose you want to print notes for your presentation. If what you
 want is to print everything that can be seen on screen but use the
 least number of printed pages, then the following may be helpful. It
 removes any view whose layers are a subset of another view's
-layers. So incremental views are not shown. This is more flexible than
-the -lastview option of ipetoipe because it allows multiple views to
-be printed automatically.
+layers. So incremental views are not shown. (The same can also be done by marking views in Ipe manually, but this script does it automatically.)
 
 ~~~~~
  #!/usr/bin/lua
