@@ -14,12 +14,7 @@ A Mac OS X app for Ipe is available from the [homepage](http://ipe.otfried.org).
 
 Ipe is included in several Linux distributions, including Debian, Ubuntu, Linux Mint, openSuse, etc. You can install Ipe through the distribution's package manager.
 
-It takes a while for a new Ipe version to make into a distribution, especially the long-term stable distributions. If you want to use the new features of the cutting edge Ipe version, you can either compile Ipe yourself, or use the Ipe AppImage instead, available from [bintray](https://bintray.com/otfried/generic/ipe#files/ipe/7.2).  The AppImage requires no installation, no compilation, and no prerequisites except for Latex.
-
-Just download the AppImage file and make it executable (e.g. say `chmod 0755 ipe-7.x.y-x86_64.AppImage` on the command line).  
-
-You can then start Ipe by clicking the AppImage file.
-
+It takes a while for a new Ipe version to make into a distribution, especially the long-term stable distributions. If you want to use the new features of the cutting edge Ipe version, you can either compile Ipe yourself (see below), or use the packages available from the [homepage](http://ipe.otfried.org).
 
 # Compiling and Installing Ipe
 
