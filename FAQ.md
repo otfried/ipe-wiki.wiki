@@ -25,6 +25,20 @@ or even send email to the author.  But please note that he hardly ever
 replies directly to Email about Ipe (he has a day job and many
 demanding students to advise).
 
+
+Online Latex-compilation does not work
+--------------------------------------
+
+If you get authentication errors for the online Latex compilation service, try using the HTTP protocol instead of HTTPS.
+You would need change the preference
+```
+prefs.latex_service_url = "http://latexonline.cc"
+```
+(So change `https` to `http`.)
+
+You will need to disable and again enable online compilation from the Help menu for the change to take effect.)
+
+
 Ipe doesn't work correctly on Ubuntu
 ------------------------------------
 
