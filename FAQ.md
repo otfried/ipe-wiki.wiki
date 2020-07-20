@@ -34,7 +34,7 @@ You would need change the preference
 ```
 prefs.latex_service_url = "http://latexonline.cc"
 ```
-(So change `https` to `http`.)
+(So change `https` to `http` - see *Customizing Ipe* in the [manual](http://ipe.otfried.org/manual/manual.html)).
 
 You will need to disable and again enable online compilation from the Help menu for the change to take effect.)
 
@@ -60,7 +60,7 @@ For more information, see https://github.com/otfried/ipe-issues/issues/42, https
 How do I run Ipe on a HiDPI display?
 --------------------------------------------------------
 
-Ipe currently doesn't adapt to high-resolution displays automatically on Windows and Unix.  To run Ipe on such a display, set the preferences `prefs.ui_scale` and `prefs.toolbar_scale` (see *Customizing Ipe* in the [manual](http://ipe.otfried.org/manual/manual.html)).
+Ipe currently doesn't adapt to high-resolution displays automatically on Unix.  To run Ipe on such a display, set the preferences `prefs.ui_scale` and `prefs.toolbar_scale` (see *Customizing Ipe* in the [manual](http://ipe.otfried.org/manual/manual.html)).
 
 
 I want more/other choices for colors!
