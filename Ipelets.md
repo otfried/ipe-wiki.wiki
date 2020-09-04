@@ -23,7 +23,7 @@ Ipelets that you may wish to install.
 
 * The [GML Exporter](/marcelrad/ipelet_gml_exporter)
   exports a graph to gml format. This Ipelet handles graphs similar to
-  the [Graph Ipelet](Graph_Ipelet).
+  the [Graph Ipelet](/otfried/ipelets/tree/master/graph).
 
 * [Point matching and free space
   diagram](http://www.mi.fu-berlin.de/inf/groups/ag-ti/software/ipelets.html)
