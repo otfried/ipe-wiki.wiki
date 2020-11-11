@@ -21,6 +21,8 @@ Ipelets that you may wish to install.
     Order-3 Voronoi diagrams, Delaunay triangulations, and
     Furthest-point Voronoi diagrams. 
 
+* [L1voronoi](https://github.com/postechDNN/postechDNN/tree/ipelet/dnn/IPELET/L1_voronoi) is an Ipelet to compute L1 (Manhattan) distance Voronoi diagram of point set.
+
 * The [GML Exporter](/marcelrad/ipelet_gml_exporter)
   exports a graph to gml format. This Ipelet handles graphs similar to
   the [Graph Ipelet](/otfried/ipelets/tree/master/graph).
