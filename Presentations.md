@@ -1,4 +1,4 @@
-This information is rather **outdated**.   You can read more about presentations in Ipe in [Chapter 7 of the manual](http://ipe.otfried.org/manual/manual_28.html).
+This information is rather **outdated**.   You can read more about presentations in Ipe in [Chapter 8 of the manual](https://ipe.otfried.org/manual/manual_presentations.html).
 
 Ipe is *perfect* for making presentations. You can insert PNG/BMP/JPEG/EPS/PDF images (with ipelets), insert LaTeX equations, add annotations (lines, arrows, circles, etc.) easily.
 
