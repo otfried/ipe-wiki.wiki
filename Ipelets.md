@@ -44,6 +44,8 @@ Ipelets that you may wish to install.
 
 * [quickstyles](/andreschulz/ipe_quickstyles) is an ipelet that lets you quickly define and select styles using hotkeys
 
+* [remove-empty-layers](/jonasc/ipelets) is an ipelet which removes all empty layers from the current page.
+
 The following ipelets were made at least partially obsolete by new functionality in Ipe 7.2.5:
 
 * The [Decorator Ipelet](/otfried/ipelets/tree/master/decorator) lets
