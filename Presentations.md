@@ -126,7 +126,8 @@ layers. So incremental views are not shown. (The same can also be done by markin
    for i=1,nv do weeds[i]=nil end
    for i=1,nv do
      for j=1,nv do
-       if j~=i and subset(vis[i], vis[j]) then
+       if j~=i and subset(vis[i], vis[j]) and (i>j or not subset(vis[j], vis[i])) then
+         -- from a set of equal views, keep the first view
          weeds[i]=i
          has_weed=true
          break
