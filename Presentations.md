@@ -88,11 +88,21 @@ removes any view whose layers are a subset of another view's
 layers. So incremental views are not shown. (The same can also be done by marking views in Ipe manually, but this script does it automatically.)
 
 ~~~~~
- #!/usr/bin/lua
- 
- require "ipe"
- 
- inname, outname = ...
+#!/usr/bin/env ipescript 
+-- -*- lua -*-
+----------------------------------------------------------------------
+-- Weed out views that are subsets of other views
+--
+-- Run this script as "ipescript ipe-weed <input-presentation> <handouts.pdf>"
+----------------------------------------------------------------------
+
+if #argv ~= 2 then
+  io.stderr:write("Usage: ipescript ipe-weed <input-presentation> <handouts.pdf>\n")
+  return
+end
+
+local inname = argv[1]
+local outname = argv[2]
  
  if not outname then
    io.stderr:write("Usage: ipe-weed <inputfile> <outputfile>\n")
@@ -149,9 +159,9 @@ layers. So incremental views are not shown. (The same can also be done by markin
  doc:save(outname)
 ~~~~~
 
-To use the code, save it to a file (called e.g., ipe-weed), then
-change its permission to 700 (executable), then run
+To use the code, save it to a file called `ipe-weed.lua`, store that file in one of your Ipe script directories (e.g. `~/.ipe/scripts`),
+then run
 
-    ipe-weed inputfile output.pdf
+    ipescript ipe-weed inputfile output.pdf
 
 where `inputfile` can be any valid ipe file.
