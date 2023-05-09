@@ -20,68 +20,27 @@ It takes a while for a new Ipe version to make into a distribution, especially t
 
 ## Linux
 
+**The instructions in the following are hopelessly outdated.  Start with the file `install.txt` in the Ipe source distribution and check back here if needed.**
+
 ### Debian, Ubuntu, Mint
 
-Download and uncompress the file with the source code (I will assume
-it is in the folder ipe). Then, type the following commands.  (Change
-7.x.y to the current Ipe version, e.g. 7.2.6.)
+Download and uncompress the file with the source code. Then, type the following commands.  (Change
+7.x.y to the current Ipe version, e.g. 7.2.27.)
 
-Some systems do not have `qtbase5-dev-tools`, but have the `moc` tool anyway.
-
-    $ sudo apt-get install checkinstall zlib1g-dev qtbase5-dev qtbase5-dev-tools
-    $ sudo apt-get install libfreetype6-dev libcairo2-dev libjpeg8-dev
-    $ sudo apt-get install libpng12-dev liblua5.3-dev
-    $ cd ./src
-    $ export QT_SELECT=5
-    $ make IPEPREFIX=/usr/local
-    $ sudo checkinstall --pkgname=ipe --pkgversion=7.x.y --backup=no \
+    sudo apt-get install build-essentials checkinstall
+    sudo apt-get install qt6-base-dev qt6-base-dev-tools
+    sudo apt-get install libqt6svg6
+    sudo apt-get install libfreetype6-dev libcairo2-dev libjpeg8-dev
+    sudo apt-get install libpng-dev liblua5.4-dev zlib1g-dev
+    sudo apt-get install libspiro-dev libgsl-dev curl
+    cd src
+    make IPEPREFIX=/usr/local
+    sudo checkinstall --pkgname=ipe --pkgversion=7.x.y --backup=no \
     	 --fstrans=no --default make install IPEPREFIX=/usr/local
-    $ sudo ldconfig
+    sudo ldconfig
+
 
 Finally, you might add a menu item pointing to /usr/local/bin/ipe.
-
-### Debian, Ubuntu, Mint with Qt 4
-
-You can still compile Ipe with Qt 4, and that may be better on an older system or if all your other apps use Qt 4.
-
-Install the package `libqt4-dev`.
-
-Change the settings for `QT_CFLAGS` and `QT_LIBS` in *src/config.mak* for Qt 4:
-
-```
-QT_CFLAGS     ?= $(shell pkg-config --cflags QtGui QtCore)
-QT_LIBS       ?= $(shell pkg-config --libs QtGui QtCore)
-```
-
-You may also need to change the `moc` program to run the one for Qt4. (You can check with `moc -v`, it should display version `4.x.y`.)  If `moc` alone doesn't work, try setting the environment variable `QT_SELECT` to 4, e.g. like this in bash:
-
-```
-export QT_SELECT=4
-```
-(Check again with `moc -v`.)  Your `moc` may also be called `moc-qt4`.  
-
-
-### Fedora
-
-Download and uncompress the file with the source code (I will assume
-it is in the folder ipe). Then, type the following commands. Commands
-started with # should be typed as root.
-
-    # yum -y install cairo-devel qt-devel lua-devel gcc gcc-c++ 
-    $ cd ipe/src
-    $ make IPEPREFIX=/usr/local
-    # make install IPEPREFIX=/usr/local
-    # echo /usr/local/lib/ >/etc/ld.so.conf.d/ipe7.conf
-    # ldconfig
-    $ ipe
-
-#### Fedora 23
-
-In addition to the above steps, there were a few other things I had to do before running make.
-
-    ln -s /usr/lib/pkgconfig/lua.pc /usr/lib/pkgconfig/lua5.2.pc
-    dnf install libjpeg-turbo-devel qt5-qtbase-devel                
-    PATH=$PATH:/usr/lib/qt5/bin                                     #`moc` missing from path
 
 ### Archlinux
 
