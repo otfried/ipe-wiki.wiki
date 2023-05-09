@@ -10,6 +10,11 @@ A Windows package for Ipe is available from the [homepage](http://ipe.otfried.or
 
 A Mac OS X app for Ipe is available from the [homepage](http://ipe.otfried.org).
 
+If you have [homebrew](https://brew.sh/) installed, you can install Ipe by simply saying:
+```
+brew install --cask ipe
+```
+
 ## Linux
 
 Ipe is included in several Linux distributions, including Debian, Ubuntu, Linux Mint, openSuse, etc. You can install Ipe through the distribution's package manager.
@@ -19,8 +24,6 @@ It takes a while for a new Ipe version to make into a distribution, especially t
 # Compiling and Installing Ipe
 
 ## Linux
-
-**The instructions in the following are hopelessly outdated.  Start with the file `install.txt` in the Ipe source distribution and check back here if needed.**
 
 ### Debian, Ubuntu, Mint
 
@@ -50,6 +53,8 @@ If you have yaourt installed:
 
 ### Nix / NixOS
 
+This is **very outdated.**
+
 Use the packaged derivation from [nixpkgs](https://github.com/NixOS/nixpkgs/blob/1c6bdbc766e975b8ccd9b52e08d932e564ece1d8/pkgs/applications/graphics/ipe/default.nix#L36) : 
 	
 	nix-env -iA nixos.ipe
@@ -59,6 +64,8 @@ Use the packaged derivation from [nixpkgs](https://github.com/NixOS/nixpkgs/blob
 Since Ipe 7.2.1, the Ipe app available on the Ipe homepage is a small download and fully self-contained.  Most Ipe users should use this rather than trying to compile Ipe themselves. Otherwise, see the instructions in the *macos.txt* file in the source distribution.
 
 ## Windows
+
+These instructions are for a **very outdated** version and will not work for a recent Ipe version.
 
 The following step-by-step guide describes how to compile Ipe 7.1.8 under Windows.
 
