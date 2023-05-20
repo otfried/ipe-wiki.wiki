@@ -27,6 +27,6 @@ For more information, see https://github.com/otfried/ipe-issues/issues/42, https
 How do I run Ipe on a HiDPI display?
 --------------------------------------------------------
 
-Ipe currently doesn't adapt to high-resolution displays automatically on Unix.  To run Ipe on such a display, set the preferences `prefs.ui_scale` and `prefs.toolbar_scale` (see *Customizing Ipe* in the [manual](https://otfried.github.io/ipe/)).
+Ipe currently doesn't adapt to high-resolution displays automatically on Unix.  To run Ipe on such a display, set the preferences `prefs.ui_scaling` and `prefs.toolbar_scaling` (see *Customizing Ipe* in the [manual](https://otfried.github.io/ipe/)).
 
 
