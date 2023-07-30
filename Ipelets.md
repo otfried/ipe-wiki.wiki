@@ -46,6 +46,8 @@ Ipelets that you may wish to install.
 
 * [remove-empty-layers](/jonasc/ipelets) is an ipelet which removes all empty layers from the current page.
 
+* [embedding visualizer](/lluisalemanypuig/ipe.embedviz) is an ipelet that can draw linear, circular and bipartite arrangements of graphs. In all three cases, it can calculate the number of crossings among all edges of the graphs and the sum of edge lengths.
+
 The following ipelets were made at least partially obsolete by new functionality in Ipe 7.2.5:
 
 * The [Decorator Ipelet](/otfried/ipelets/tree/master/decorator) lets
