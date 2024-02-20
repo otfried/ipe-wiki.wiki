@@ -48,6 +48,10 @@ Ipelets that you may wish to install.
 
 * [embedding visualizer](/lluisalemanypuig/ipe.embedviz) is an ipelet that can draw linear, circular and bipartite arrangements of graphs. In all three cases, it can calculate the number of crossings among all edges of the graphs and the sum of edge lengths.
 
+* [ipe-copytools](/Marian-Braendle/ipe-copytools) implements 3 additional GUI tools to create linear patterns, circular patterns and patterns along paths.
+
+* [ipe-lassotool](/Marian-Braendle/ipe-lassotool) implements a lasso selection tool in Ipe
+
 The following ipelets were made at least partially obsolete by new functionality in Ipe 7.2.5:
 
 * The [Decorator Ipelet](/otfried/ipelets/tree/master/decorator) lets
