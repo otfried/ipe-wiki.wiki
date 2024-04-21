@@ -57,6 +57,21 @@
 <th width="24%"><img src="https://cdn.rawgit.com/TungstenHub/tngt-ipe/master/svg/touching_circles_solution.svg" width=160px /></th>
 </tr>
 </table>
+
+* Ipelet to generate animated visualizations of the most important convex hull algorithms: https://github.com/Marian-Braendle/convex-hull-algorithms
+<table>
+<tr>
+<th width="24%"><img src="https://github.com/Marian-Braendle/convex-hull-algorithms/raw/main/img/bruteforce_circular.gif" width=160px /></th>
+<th width="24%"><img src="https://github.com/Marian-Braendle/convex-hull-algorithms/raw/main/img/graham_circular.gif" width=160px /></th>
+<th width="24%"><img src="https://github.com/Marian-Braendle/convex-hull-algorithms/raw/main/img/jarvis_circular.gif" width=160px /></th>
+<th width="24%"><img src="https://github.com/Marian-Braendle/convex-hull-algorithms/raw/main/img/quickhull_circular.gif" width=160px /></th>
+</tr>
+<tr>
+<th width="24%"><img src="https://github.com/Marian-Braendle/convex-hull-algorithms/raw/main/img/monotonchain_circular.gif" width=160px />
+<th width="24%"><img src="https://github.com/Marian-Braendle/convex-hull-algorithms/raw/main/img/kirkpatrickseidel_circular.gif" width=160px />
+<th width="24%"><img src="https://github.com/Marian-Braendle/convex-hull-algorithms/raw/main/img/chan_circular.gif" width=160px /></th>
+</tr>
+</table>
 * (Add your stuff here)
 
 ## Presentations
