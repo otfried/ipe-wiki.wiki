@@ -8,7 +8,7 @@ Ipe distribution (in *src/ipelets/qvoronoi*), but are not compiled by
 default because you need to have the [*qhull*
 library](http://www.qhull.org). 
 
-The Windows binary distribution, the Linux AppImage, and the OSX Ipe.app already contain this Ipelet.
+The Windows binary distribution and the MacOS Ipe.app already contain this Ipelet.
 
 On Linux, you can include this ipelet during the Ipe compilation by installing the package **libqhull-dev**, and setting
 
