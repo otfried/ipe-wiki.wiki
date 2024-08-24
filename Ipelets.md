@@ -52,6 +52,8 @@ Ipelets that you may wish to install.
 
 * [ipe-lassotool](/Marian-Braendle/ipe-lassotool) implements a lasso selection tool in Ipe
 
+* [ipe projections](https://github.com/Tomas38/ipe-projections) can make axonometric projections easy when creating simple 3D drawings
+
 The following ipelets were made at least partially obsolete by new functionality in Ipe 7.2.5:
 
 * The [Decorator Ipelet](/otfried/ipelets/tree/master/decorator) lets
