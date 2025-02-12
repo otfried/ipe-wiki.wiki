@@ -54,6 +54,9 @@ Ipelets that you may wish to install.
 
 * [ipe projections](https://github.com/Tomas38/ipe-projections) can make axonometric projections easy when creating simple 3D drawings
 
+* The [Ipelets for Convex Polygonal Geometry](https://github.com/GeneralCoder365/umd_ipelets/) are a collection of tools for visualizing and computing polygonal geometry structures, including Minkowski sums, Macbeath regions, Funk/Hilbert balls, and more.
+
+
 The following ipelets were made at least partially obsolete by new functionality in Ipe 7.2.5:
 
 * The [Decorator Ipelet](/otfried/ipelets/tree/master/decorator) lets
