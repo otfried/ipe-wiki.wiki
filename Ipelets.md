@@ -54,8 +54,7 @@ Ipelets that you may wish to install.
 
 * [ipe projections](https://github.com/Tomas38/ipe-projections) can make axonometric projections easy when creating simple 3D drawings
 
-* The [Ipelets for Convex Polygonal Geometry](https://github.com/GeneralCoder365/umd_ipelets/) are a collection of tools for visualizing and computing polygonal geometry structures, including Minkowski sums, Macbeath regions, Funk/Hilbert balls, and more.
-
+* The [UMD Ipelets](https://augustegezalyan.netlify.app/ipelets) ([source](https://github.com/Otcavo/Ipelets-Full-Library)) are a library of about 50 computational geometry constructions from the SoCG Media Expositions 2024–2026: polygon union, intersection and subtraction, Minkowski sums, polar bodies, Macbeath regions and floating bodies; Funk and Hilbert balls and spanning trees; quadtrees, trapezoidal maps, triangulation, onion peeling and beta skeletons; 16 neighborhood graphs (Gabriel, relative neighborhood, Urquhart, Yao, k-nearest and more); clustering (k-means, k-medoids, DBSCAN, HDBSCAN, mean shift, linkage); and fractals.
 
 The following ipelets were made at least partially obsolete by new functionality in Ipe 7.2.5:
 
