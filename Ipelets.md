@@ -56,6 +56,8 @@ Ipelets that you may wish to install.
 
 * The [UMD Ipelets](https://augustegezalyan.netlify.app/ipelets) ([source](https://github.com/Otcavo/Ipelets-Full-Library)) are a library of about 50 computational geometry constructions from the SoCG Media Expositions 2024–2026: polygon union, intersection and subtraction, Minkowski sums, polar bodies, Macbeath regions and floating bodies; Funk and Hilbert balls and spanning trees; quadtrees, trapezoidal maps, triangulation, onion peeling and beta skeletons; 16 neighborhood graphs (Gabriel, relative neighborhood, Urquhart, Yao, k-nearest and more); clustering (k-means, k-medoids, DBSCAN, HDBSCAN, mean shift, linkage); and fractals.
 
+* [Generate image](/blovett80/pixel-creative-plugins/tree/main/ipe) inserts a picture from a text prompt into a drawing. It requires desktop Ipe, Python with Tk and a PixelDojo or PixelRouter API key. Live requests can incur charges.
+
 The following ipelets were made at least partially obsolete by new functionality in Ipe 7.2.5:
 
 * The [Decorator Ipelet](/otfried/ipelets/tree/master/decorator) lets
